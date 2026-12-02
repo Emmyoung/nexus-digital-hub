@@ -1,0 +1,1879 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="Emmanuel of Nexus Digital Service designs high-converting websites on WordPress, Wix, Squarespace and Framer for startups, small businesses, e-learning brands and e-commerce stores, plus AI cinematic and UGC video. 7+ years, 5-star rated. Get a free quote." />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <title>Nexus Digital Service | Emmanuel — WordPress, Wix, Squarespace and Framer Website Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --bg:#0a0a0b;
+        --bg-2:#101012;
+        --bg-3:#161619;
+        --card:#121214;
+        --line:#232327;
+        --line-soft:#1b1b1f;
+        --ink:#f4f3ee;
+        --ink-2:#b9b7ae;
+        --ink-3:#8a887f;
+        --lime:#c6f542;
+        --lime-ink:#131503;
+        --lime-dim:rgba(198,245,66,.12);
+        --radius:14px;
+        --font-d:"Archivo",system-ui,sans-serif;
+        --font-b:"Manrope",system-ui,sans-serif;
+      }
+      *{box-sizing:border-box}
+      html{scroll-behavior:smooth}
+      body{
+        margin:0;background:var(--bg);color:var(--ink);
+        font-family:var(--font-b);font-size:16.5px;line-height:1.65;
+        -webkit-font-smoothing:antialiased;
+      }
+      ::selection{background:var(--lime);color:var(--lime-ink)}
+      img{max-width:100%;display:block}
+      a{color:inherit}
+      section{scroll-margin-top:108px}
+      .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+      h1,h2,h3{font-family:var(--font-d);line-height:1.08;margin:0;letter-spacing:-.015em}
+      h2{font-size:clamp(30px,4.4vw,46px);font-weight:800}
+      h3{font-size:19px;font-weight:700}
+      .eyebrow{
+        font-family:var(--font-d);font-size:12.5px;font-weight:700;
+        letter-spacing:.22em;text-transform:uppercase;color:var(--lime);
+        margin:0 0 16px;display:flex;align-items:center;gap:10px;
+      }
+      .eyebrow::before{content:"";width:26px;height:2px;background:var(--lime);display:inline-block}
+      .sec-head{max-width:720px;margin-bottom:44px}
+      .sec-head p{color:var(--ink-2);margin:14px 0 0;font-size:17px}
+      .section{padding:96px 0}
+      .section.alt{background:var(--bg-2);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+
+      /* ---------- Nav — Scrollz-style floating glass pill ---------- */
+      header{
+        position:sticky;top:12px;z-index:80;background:transparent;border:none;
+        padding:0 14px;pointer-events:none;
+      }
+      header .nav, header .mobile-menu{pointer-events:auto}
+      .nav{
+        display:flex;align-items:center;gap:16px;height:66px;
+        padding:7px 7px 7px 18px !important;
+        background:rgba(13,14,15,.78);backdrop-filter:blur(20px) saturate(1.5);-webkit-backdrop-filter:blur(20px) saturate(1.5);
+        border:1px solid rgba(255,255,255,.10);border-bottom:1px solid rgba(198,245,66,.28);
+        border-radius:999px;box-shadow:0 14px 38px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.09);
+      }
+      .brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex-shrink:0}
+      .logo-nav{height:36px;width:auto;display:block}
+      .logo-foot{height:58px;width:auto;display:block;max-width:100%}
+      .nav-links{display:flex;gap:2px;margin:0 auto;align-items:center;justify-content:center}
+      .nav-links a{
+        text-decoration:none;font-weight:600;font-size:14.5px;color:var(--ink-2);
+        padding:10px 12px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center;white-space:nowrap;
+      }
+      .nav-links a:hover{color:var(--ink);background:rgba(255,255,255,.07)}
+      .nav-links a.nav-cta{
+        margin-left:10px;
+      }
+      .burger{
+        display:none;margin-left:auto;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);
+        border-radius:999px;width:44px;height:44px;cursor:pointer;
+        align-items:center;justify-content:center;flex-direction:column;gap:5px;flex-shrink:0;
+      }
+      .burger span{display:block;width:20px;height:2px;background:var(--ink)}
+      .mobile-menu{
+        display:none;max-width:1180px;margin:8px auto 0;padding:10px;
+        background:rgba(13,14,15,.92);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+        border:1px solid rgba(255,255,255,.10);border-radius:22px;box-shadow:0 18px 40px rgba(0,0,0,.5);
+      }
+      .mobile-menu.open{display:block}
+      .mobile-menu a{display:flex;align-items:center;min-height:46px;text-decoration:none;font-weight:600;color:var(--ink-2);padding:4px 14px;border-radius:12px}
+      .mobile-menu a:hover{background:rgba(255,255,255,.06);color:var(--ink)}
+      .mobile-menu a:last-child{color:var(--lime);font-weight:700}
+
+      /* ---------- Buttons — Scrollz exact: 45px pill, 2px animated gradient border only, solid fill ---------- */
+      @keyframes btnBorderTravel{0%{background-position:0 0,0% 50%}100%{background-position:0 0,300% 50%}}
+      .btn, a.nav-cta{
+        position:relative;
+        display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;
+        font-family:var(--font-b);font-weight:600;font-size:16px;line-height:1;text-align:center;white-space:nowrap;
+        height:45px;min-height:45px;max-height:45px;padding:0 19px;border-radius:23px;cursor:pointer;
+        border:2px solid transparent;
+      }
+      /* Dark variant — solid #000 fill (a shade deeper than the page), white text, gradient only in the border */
+      .btn-lime, .btn-ghost{
+        color:#ffffff !important;
+        background:linear-gradient(#000000,#000000) padding-box,linear-gradient(110deg,#c6f542,#7ee8c7,#c6f542,#8fe04f,#7ee8c7,#c6f542) border-box;
+        background-size:100% 100%,300% 100%;animation:btnBorderTravel 5s linear infinite;
+      }
+      .btn-lime:hover, .btn-ghost:hover{
+        color:#ffffff !important;
+        background:linear-gradient(#000000,#000000) padding-box,linear-gradient(110deg,#eaff7a,#a9f7dc,#eaff7a,#b8ff70,#a9f7dc,#eaff7a) border-box;
+        background-size:100% 100%,300% 100%;
+      }
+      /* Light variant — solid #fff fill, black text (header CTA + final contact CTA) */
+      a.nav-cta, .btn-light{
+        color:#000000 !important;
+        background:linear-gradient(#ffffff,#ffffff) padding-box,linear-gradient(110deg,#c6f542,#7ee8c7,#c6f542,#8fe04f,#7ee8c7,#c6f542) border-box;
+        background-size:100% 100%,300% 100%;animation:btnBorderTravel 5s linear infinite;
+      }
+      a.nav-cta:hover, .btn-light:hover{
+        color:#000000 !important;
+        background:linear-gradient(#ffffff,#ffffff) padding-box,linear-gradient(110deg,#eaff7a,#a9f7dc,#eaff7a,#b8ff70,#a9f7dc,#eaff7a) border-box;
+        background-size:100% 100%,300% 100%;
+      }
+      .btn-small{height:45px;min-height:45px;max-height:45px;padding:0 19px;font-size:16px;border-width:2px}
+      .btn .arr{font-weight:800}
+
+      /* ---------- Hero — Portfolite-style monochrome smoke on pure black ---------- */
+      .hero{padding:104px 0 0;overflow:hidden;position:relative;background:#000000;isolation:isolate}
+      .hero-smoke{
+        position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;
+        mix-blend-mode:screen;opacity:0;display:block;background:#000000;
+      }
+      .hero::before{
+        content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+        background:radial-gradient(ellipse 640px 360px at 50% 30%,rgba(198,245,66,.09) 0%,rgba(126,232,199,.05) 42%,transparent 72%);
+      }
+      .hero::after{
+        content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+        background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,transparent 18%,transparent 72%,rgba(10,10,11,.72) 92%,#0a0a0b 100%);
+        box-shadow:inset 0 1px 0 rgba(255,255,255,.04);
+      }
+      .hero>.wrap{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center}
+      .hero h1,.hero .hero-tag{text-shadow:0 2px 26px rgba(0,0,0,.88),0 1px 4px rgba(0,0,0,.92)}
+      .hero h1{will-change:filter,transform;transform-origin:center top}
+      .hero .showcase{position:relative;z-index:2;align-self:stretch;width:100%;text-align:left}
+      /* Site-wide custom cursor dot — Portfolite style, alongside the normal cursor */
+      .cursor-dot{
+        position:fixed;top:0;left:0;width:14px;height:14px;border-radius:50%;
+        background:#ffffff;pointer-events:none;z-index:9999;opacity:0;
+        box-shadow:0 0 14px 5px rgba(255,255,255,.38),0 0 28px 10px rgba(255,255,255,.16);
+        transform:translate(-100px,-100px);
+      }
+      @media (hover:none),(pointer:coarse){.cursor-dot{display:none}}
+      .hero-tag{
+        display:inline-flex;align-items:center;justify-content:center;gap:9px;
+        border:1px solid rgba(255,255,255,.14);
+        background:rgba(255,255,255,.055);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);
+        border-radius:999px;padding:9px 18px;
+        box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 8px 28px rgba(0,0,0,.35);
+        font-size:13.5px;font-weight:600;color:#E4EAE7;margin:6px auto 34px;text-align:center;align-self:center;line-height:1.35;
+      }
+      .hero-tag .dot{width:8px;height:8px;border-radius:50%;background:var(--lime);flex-shrink:0;box-shadow:0 0 0 4px rgba(198,245,66,.14),0 0 12px rgba(198,245,66,.85)}
+      .hero h1{font-size:clamp(42px,7vw,76px);font-weight:900;line-height:1.05;letter-spacing:-0.02em;max-width:900px;margin:0 auto;text-align:center;color:#ffffff}
+      .hero h1 .hl{
+        display:inline-block;
+        background-image:linear-gradient(92deg,#D8FF7A 0%,#B8F169 32%,#7EE8A8 68%,#4ADE9E 100%);
+        -webkit-background-clip:text;background-clip:text;
+        -webkit-text-fill-color:transparent;color:transparent;
+        text-shadow:none;filter:none;-webkit-filter:none;
+      }
+      .hero .sub{
+        font-size:clamp(17.5px,1.9vw,19px);font-weight:400;line-height:1.7;letter-spacing:.01em;
+        color:#E4EAE7;opacity:1;max-width:680px;margin:28px auto 36px;text-align:center;
+        text-shadow:0 1px 18px rgba(0,0,0,.55);
+      }
+      .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;align-items:center;width:100%}
+      .hero .btn-lime{box-shadow:0 0 0 1px rgba(198,245,66,.10),0 10px 34px rgba(198,245,66,.20),0 4px 16px rgba(0,0,0,.45)}
+      .hero .btn-lime:hover{box-shadow:0 0 0 1px rgba(198,245,66,.16),0 12px 40px rgba(198,245,66,.26),0 4px 16px rgba(0,0,0,.45)}
+      .hero .btn-ghost{box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 6px 24px rgba(0,0,0,.38)}
+      .trust{
+        display:flex;flex-wrap:wrap;gap:10px;margin-top:42px;padding:6px 0 8px;
+        border-top:none;justify-content:center;align-items:center;text-align:center;width:100%;
+        font-size:14.5px;font-weight:600;color:#E4EAE7;
+      }
+      .trust>span{
+        display:inline-flex;align-items:center;justify-content:center;gap:7px;text-align:center;color:#E4EAE7;
+        background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10);
+        backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+        border-radius:999px;padding:10px 17px;line-height:1.35;
+        box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 8px 24px rgba(0,0,0,.28);
+      }
+      .trust b{color:#E4EAE7;font-weight:800}
+      .trust .stars{color:#F5B921;letter-spacing:2px;text-shadow:0 0 12px rgba(245,185,33,.35)}
+
+      /* browser mockups */
+      .showcase{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;padding:38px 0 96px}
+      .hero .mock{box-shadow:0 28px 64px rgba(0,0,0,.58),0 8px 24px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.03);border-color:rgba(255,255,255,.11)}
+      .mock{
+        background:var(--bg-3);border:1px solid var(--line);border-radius:16px;overflow:hidden;
+      }
+      .mock-bar{display:flex;align-items:center;gap:6px;padding:11px 14px;border-bottom:1px solid var(--line-soft);background:#0d0d0f}
+      .mock-bar i{width:9px;height:9px;border-radius:50%;background:#333338;display:block}
+      .mock-bar .url{margin-left:10px;background:#1c1c20;border-radius:6px;height:18px;flex:1;max-width:230px}
+      .mock-body{padding:26px}
+      .sk{border-radius:6px;background:#26262b}
+      .sk.lime{background:var(--lime)}
+      .sk.soft{background:#1e1e22}
+      .mock-h{height:26px;width:72%;margin-bottom:10px}
+      .mock-h2{height:26px;width:46%;margin-bottom:18px}
+      .mock-p{height:9px;width:88%;margin-bottom:8px}
+      .mock-p2{height:9px;width:64%;margin-bottom:22px}
+      .mock-btn{height:34px;width:128px;border-radius:9px}
+      .mock-row{display:flex;gap:12px;margin-top:24px}
+      .mock-tile{flex:1;height:74px;border-radius:10px}
+      .reel-mini{display:flex;flex-direction:column}
+      .reel-screen{
+        flex:1;min-height:230px;position:relative;border-radius:0;
+        background:linear-gradient(160deg,#23231a 0%,#141410 45%,#0d0d0f 100%);
+        display:flex;align-items:center;justify-content:center;
+      }
+      .play{
+        width:64px;height:64px;border-radius:50%;background:var(--lime);color:var(--lime-ink);
+        display:flex;align-items:center;justify-content:center;font-size:22px;padding-left:4px;
+        box-shadow:0 10px 34px rgba(198,245,66,.25);
+      }
+      .reel-cap{padding:16px 20px;font-size:14px;color:var(--ink-2)}
+      .reel-cap b{color:var(--ink);display:block;font-family:var(--font-d);font-size:15px}
+      .reel-cap .ig-link{margin-top:12px}
+
+      /* hero showcase — filled panels */
+      .mock-bar .url-text{
+        height:auto;flex:0 1 auto;max-width:100%;padding:4px 12px;
+        font-size:12.5px;font-weight:600;color:var(--ink-2);
+        white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3;
+      }
+      .hero-feat img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+      .hero-feat-body{padding:22px 24px 24px}
+      .hero-feat-body h3{font-size:19px;margin-bottom:8px}
+      .hero-feat-body p{margin:0 0 18px;color:var(--ink-2);font-size:15px}
+      .hero-video-wrap{flex:1;min-height:300px}
+      .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#000}
+
+      /* ---------- Filter + Projects ---------- */
+      .filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+      .filter-btn{
+        font-family:var(--font-b);font-weight:600;font-size:16px;cursor:pointer;line-height:1;text-align:center;white-space:nowrap;
+        color:#ffffff;height:45px;min-height:45px;max-height:45px;padding:0 19px;border-radius:23px;
+        display:inline-flex;align-items:center;justify-content:center;
+        border:2px solid transparent;
+        background:linear-gradient(#000000,#000000) padding-box,linear-gradient(110deg,#c6f542,#7ee8c7,#c6f542,#8fe04f,#7ee8c7,#c6f542) border-box;
+        background-size:100% 100%,300% 100%;animation:btnBorderTravel 5s linear infinite;
+      }
+      .filter-btn:hover{
+        color:#ffffff;
+        background:linear-gradient(#000000,#000000) padding-box,linear-gradient(110deg,#eaff7a,#a9f7dc,#eaff7a,#b8ff70,#a9f7dc,#eaff7a) border-box;
+        background-size:100% 100%,300% 100%;
+      }
+      .filter-btn.active{
+        color:#000000;font-weight:600;
+        background:linear-gradient(#ffffff,#ffffff) padding-box,linear-gradient(110deg,#c6f542,#7ee8c7,#c6f542,#8fe04f,#7ee8c7,#c6f542) border-box;
+        background-size:100% 100%,300% 100%;animation:btnBorderTravel 5s linear infinite;
+      }
+      .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+      .card{
+        background:var(--card);border:1px solid var(--line-soft);border-radius:18px;
+        overflow:hidden;display:flex;flex-direction:column;
+        transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;
+      }
+      .card:hover{transform:translateY(-4px);border-color:rgba(198,245,66,.4);box-shadow:0 18px 42px rgba(0,0,0,.42),0 0 22px rgba(198,245,66,.10)}
+      .card.hidden{display:none}
+      .project-thumb{aspect-ratio:16/10;overflow:hidden;position:relative;background:#101012;flex-shrink:0}
+      .project-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .55s ease}
+      .project-thumb img.pos-top{object-position:center 22%}
+      .card:hover .project-thumb img{transform:scale(1.045)}
+      .project-thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 58%,rgba(5,5,6,.42));pointer-events:none}
+      .proj-badge{
+        position:absolute;top:12px;left:12px;z-index:2;background:rgba(8,9,7,.78);color:#fff;
+        backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+        font-size:11.5px;font-weight:700;letter-spacing:.06em;
+        padding:6px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.22);
+      }
+      .proj-badge b{color:var(--lime);font-weight:800}
+      .card-body{padding:22px;display:flex;flex-direction:column;gap:9px;flex:1}
+      .card-body .btn{align-self:flex-start;margin-top:10px}
+      .card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+      .card h3{font-size:18.5px}
+      .platform{
+        font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+        color:var(--lime);background:var(--lime-dim);padding:4px 10px;border-radius:999px;white-space:nowrap;
+      }
+      .card p{margin:0;color:var(--ink-2);font-size:15px;flex:1}
+      .tags{display:flex;flex-wrap:wrap;gap:7px}
+      .tags span{font-size:12.5px;font-weight:600;color:var(--ink-3);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+      .card-link{
+        margin-top:6px;font-family:var(--font-d);font-weight:700;font-size:14.5px;color:var(--ink);
+        text-decoration:none;display:inline-flex;align-items:center;gap:7px;min-height:36px;
+      }
+      .card-link:hover{color:var(--lime)}
+      .sec-cta{margin-top:42px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+      .sec-cta p{margin:0;font-family:var(--font-d);font-weight:700;font-size:19px}
+
+      /* ---------- Video section ---------- */
+      .video-grid{display:grid;grid-template-columns:1fr;gap:0;align-items:start}
+      .video-grid>.reveal:first-child{max-width:740px}
+      .deliver{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:13px}
+      .deliver li{display:flex;gap:12px;color:var(--ink-2);font-size:16px}
+      .deliver li::before{content:"✓";color:var(--lime-ink);background:var(--lime);font-weight:900;font-size:12px;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:3px}
+      .deliver li b{color:var(--ink)}
+      .turnaround{
+        margin-top:28px;display:inline-flex;align-items:center;gap:10px;
+        border:1px solid rgba(198,245,66,.45);background:var(--lime-dim);
+        padding:12px 18px;border-radius:12px;font-family:var(--font-d);font-weight:700;font-size:15px;
+      }
+      .reels{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch;margin-top:46px}
+      @media (min-width:1021px){
+        .reels>.reel:last-child{grid-column:2}
+      }
+      .reel{
+        border-radius:16px;overflow:hidden;border:1px solid var(--line);position:relative;
+        display:flex;flex-direction:column;justify-content:flex-start;background:#0d0d0f;height:100%;
+      }
+      .reel .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-60%);width:54px;height:54px;font-size:18px}
+      .reel-featured{border-color:rgba(198,245,66,.45)}
+      .reel-real{background:#111113;justify-content:flex-start}
+      .reels .video-wrap{aspect-ratio:16/10;flex-shrink:0;overflow:hidden;width:100%}
+      .reel-real video{width:100%;height:100%;display:block;background:#000;object-fit:cover}
+      .reel-badge{
+        position:absolute;top:12px;left:12px;z-index:3;background:var(--lime);color:var(--lime-ink);
+        font-family:var(--font-d);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+        padding:6px 10px;border-radius:999px;
+      }
+      .reel-duration{
+        position:absolute;top:12px;right:12px;z-index:3;background:rgba(5,5,6,.82);color:#fff;
+        font-family:var(--font-d);font-size:11.5px;font-weight:700;letter-spacing:.06em;
+        padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.18);
+      }
+      .reel-info{padding:16px 16px 18px;background:#121214;flex:1;display:flex;flex-direction:column}
+      .reel-info .unmute-hint{margin-bottom:12px}
+      .reel-info .ig-link{margin-top:auto;align-self:flex-start}
+      .reel-info .fmt,.reel-meta .fmt{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+      .reel-info h3{font-size:16.5px;margin:6px 0 5px;line-height:1.25}
+      .reel-info p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.55}
+      .reel-info .unmute-hint{margin-top:10px;font-size:12.5px;color:var(--ink-3);font-weight:600}
+      .ig-link{
+        display:inline-flex;align-items:center;justify-content:center;gap:7px;margin-top:12px;height:45px;min-height:45px;max-height:45px;
+        font-family:var(--font-b);font-weight:600;font-size:15px;line-height:1;white-space:nowrap;color:#ffffff;text-decoration:none;cursor:pointer;
+        border:2px solid transparent;border-radius:23px;padding:0 19px;
+        background:linear-gradient(#000000,#000000) padding-box,linear-gradient(110deg,#c6f542,#7ee8c7,#c6f542,#8fe04f,#7ee8c7,#c6f542) border-box;
+        background-size:100% 100%,300% 100%;animation:btnBorderTravel 5s linear infinite;
+      }
+      .ig-link:hover{
+        color:#ffffff;
+        background:linear-gradient(#000000,#000000) padding-box,linear-gradient(110deg,#eaff7a,#a9f7dc,#eaff7a,#b8ff70,#a9f7dc,#eaff7a) border-box;
+        background-size:100% 100%,300% 100%;
+      }
+      .unmute-btn{
+        position:absolute;right:12px;bottom:12px;z-index:4;background:rgba(10,10,11,.88);color:#fff;
+        border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:8px 12px;cursor:pointer;
+        font-family:var(--font-d);font-weight:700;font-size:12.5px;min-height:36px;
+      }
+      .unmute-btn:hover{border-color:var(--lime);color:var(--lime)}
+      .video-wrap{position:relative;background:#000}
+      .reel-meta{padding:16px;background:linear-gradient(transparent,rgba(5,5,6,.88) 30%)}
+      .reel-meta h3{font-size:16.5px;margin:5px 0 4px}
+      .reel-meta p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.5}
+      .reel-lines{position:absolute;top:16px;left:16px;right:16px}
+      .reel-lines i{display:block;height:7px;border-radius:4px;background:rgba(255,255,255,.28);margin-bottom:7px}
+      .reel-lines i:first-child{width:70%;background:rgba(255,255,255,.75)}
+      .reel-lines i:last-child{width:45%}
+
+      /* ---------- About — sticky profile card, scrolling story ---------- */
+      .about-grid{display:grid;grid-template-columns:380px 1fr;gap:52px;align-items:start}
+      .photo-card{position:sticky;top:100px;background:var(--card);border:1px solid var(--line-soft);border-radius:var(--radius);padding:28px 26px;text-align:center}
+      .photo-card img{width:132px;height:132px;border-radius:50%;object-fit:cover;margin:6px auto 16px;border:3px solid var(--lime)}
+      .photo-card .name{font-family:var(--font-d);font-weight:800;font-size:22px;margin:0}
+      .photo-card .role{color:var(--lime);font-size:14px;font-weight:700;margin-top:4px}
+      .photo-card .about-intro{color:var(--ink-2);font-size:15px;line-height:1.55;margin:12px 0 0}
+      .photo-card .pills{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin-top:18px}
+      .photo-card .pills span{font-size:12.5px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:5px 11px;color:var(--ink-2)}
+      .photo-card .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px;text-align:center}
+      .photo-card .stat{background:var(--bg-2);border:1px solid var(--line-soft);border-radius:12px;padding:16px 10px}
+      .photo-card .stat .num{font-size:26px}
+      .photo-card .about-cta{margin-top:22px}
+      .photo-card .about-cta .btn{width:100%;justify-content:center}
+      .about-copy{display:flex;flex-direction:column}
+      .about-block{padding:6px 0 30px;margin-bottom:30px;border-bottom:1px solid var(--line-soft)}
+      .about-block:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+      .about-block h3{font-size:21px;margin-bottom:13px;color:var(--ink)}
+      .about-block h3::before{content:"";display:inline-block;width:22px;height:2px;background:var(--lime);vertical-align:middle;margin-right:11px}
+      .about-copy p{color:var(--ink-2);margin:0 0 16px;font-size:16.5px}
+      .about-copy p:last-child{margin-bottom:0}
+      .about-copy p b{color:var(--ink)}
+      .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+      .stat{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--radius);padding:20px 16px}
+      .stat .num{font-family:var(--font-d);font-weight:900;font-size:32px;color:var(--lime);line-height:1}
+      .stat .lbl{font-size:13.5px;color:var(--ink-2);margin-top:7px;font-weight:600}
+
+      /* ---------- Process (Scrollz-style vertical timeline) ---------- */
+      .process-section{position:relative;overflow:hidden}
+      .proc-timeline{position:relative;max-width:1080px;margin:6px auto 0;padding:12px 0 4px}
+      .proc-track{
+        position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);
+        width:3px;border-radius:99px;background:#232329;overflow:hidden;
+      }
+      .proc-fill{
+        display:block;width:100%;height:0%;
+        background:linear-gradient(180deg,var(--lime) 0%,#7ee8c7 55%,#a78bfa 100%);
+        border-radius:99px;transition:height .18s linear;
+        box-shadow:0 0 14px rgba(198,245,66,.45);
+      }
+      .proc-step{position:relative;padding:26px 0 46px}
+      .proc-step:last-child{padding-bottom:14px}
+      .proc-step::before{
+        content:"";position:absolute;top:44px;width:340px;height:340px;border-radius:50%;
+        filter:blur(90px);opacity:.16;pointer-events:none;
+      }
+      .proc-step:nth-child(odd)::before{right:2%;background:#7ee8c7}
+      .proc-step:nth-child(even)::before{left:2%;background:#a78bfa}
+      .proc-step:nth-child(3)::before{background:var(--lime)}
+      .proc-dot{
+        position:absolute;top:44px;left:50%;transform:translateX(-50%);z-index:3;
+        width:52px;height:52px;border-radius:50%;
+        background:var(--bg-3);border:2px solid #34343a;color:var(--ink-3);
+        display:flex;align-items:center;justify-content:center;
+        font-family:var(--font-d);font-weight:900;font-size:14.5px;letter-spacing:.02em;
+        transition:background .4s ease,border-color .4s ease,color .4s ease,box-shadow .4s ease;
+      }
+      .proc-step.active .proc-dot{
+        background:var(--lime);border-color:var(--lime);color:var(--lime-ink);
+        box-shadow:0 0 0 7px rgba(198,245,66,.14),0 8px 26px rgba(198,245,66,.3);
+      }
+      .proc-card{
+        position:relative;width:calc(50% - 52px);
+        background:linear-gradient(165deg,#151517,var(--card) 58%);
+        border:1px solid var(--line);border-radius:20px;overflow:hidden;
+        box-shadow:0 22px 50px rgba(0,0,0,.34);
+      }
+      .proc-step.flip .proc-card{margin-left:auto}
+      /* scroll reveal — hidden state only once JS arms the timeline */
+      .proc-timeline.armed .proc-step{opacity:0;transform:translateY(38px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.8,.32,1)}
+      .proc-timeline.armed .proc-step.in{opacity:1;transform:none}
+      .proc-timeline.armed .proc-visual{opacity:0;transform:scale(.965);transition:opacity .8s ease .12s,transform .8s cubic-bezier(.22,.8,.32,1) .12s}
+      .proc-timeline.armed .proc-step.in .proc-visual{opacity:1;transform:none}
+      .proc-timeline.armed .proc-body{opacity:0;transform:translateY(14px);transition:opacity .7s ease .26s,transform .7s ease .26s}
+      .proc-timeline.armed .proc-step.in .proc-body{opacity:1;transform:none}
+      /* animated video-like visual panel */
+      .proc-visual{
+        position:relative;height:218px;overflow:hidden;isolation:isolate;
+        border-bottom:1px solid var(--line-soft);
+      }
+      .pv-base{position:absolute;inset:0;z-index:-2}
+      .pv-1 .pv-base{background:linear-gradient(150deg,#2c3d10,#101408 58%,#0a0f14)}
+      .pv-2 .pv-base{background:linear-gradient(150deg,#2c2350,#150f2e 58%,#0a1410)}
+      .pv-3 .pv-base{background:linear-gradient(150deg,#0f3d3a,#0a1d24 58%,#131126)}
+      .pv-4 .pv-base{background:linear-gradient(150deg,#3d2c10,#1d1408 58%,#0a2029)}
+      .pv-5 .pv-base{background:linear-gradient(150deg,#33205c,#170d33 55%,#1a2b08)}
+      .pv-blob{position:absolute;border-radius:50%;filter:blur(34px);z-index:-1;opacity:.75;animation:blobFloat 9s ease-in-out infinite alternate}
+      .pv-blob.b1{width:190px;height:190px;top:-64px;left:-30px}
+      .pv-blob.b2{width:150px;height:150px;bottom:-70px;right:-16px;animation-delay:-3s;animation-duration:11s}
+      .pv-blob.b3{width:92px;height:92px;top:38%;left:52%;animation-delay:-5.5s;animation-duration:8s}
+      .pv-1 .b1{background:rgba(198,245,66,.5)} .pv-1 .b2{background:rgba(126,232,199,.42)} .pv-1 .b3{background:rgba(167,139,250,.34)}
+      .pv-2 .b1{background:rgba(167,139,250,.52)} .pv-2 .b2{background:rgba(198,245,66,.34)} .pv-2 .b3{background:rgba(126,232,199,.4)}
+      .pv-3 .b1{background:rgba(126,232,199,.48)} .pv-3 .b2{background:rgba(167,139,250,.4)} .pv-3 .b3{background:rgba(198,245,66,.42)}
+      .pv-4 .b1{background:rgba(198,245,66,.44)} .pv-4 .b2{background:rgba(167,139,250,.36)} .pv-4 .b3{background:rgba(126,232,199,.42)}
+      .pv-5 .b1{background:rgba(167,139,250,.5)} .pv-5 .b2{background:rgba(198,245,66,.48)} .pv-5 .b3{background:rgba(126,232,199,.36)}
+      @keyframes blobFloat{
+        from{transform:translate(0,0) scale(1)}
+        to{transform:translate(34px,22px) scale(1.14)}
+      }
+      .pv-frame{
+        position:absolute;top:34px;left:50%;transform:translateX(-50%);
+        width:min(68%,300px);border-radius:12px;overflow:hidden;
+        background:rgba(9,9,11,.72);border:1px solid rgba(255,255,255,.16);
+        box-shadow:0 18px 40px rgba(0,0,0,.45);backdrop-filter:blur(3px);
+        animation:floaty 5.2s ease-in-out infinite;
+      }
+      @keyframes floaty{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-8px)}}
+      .pv-bar{display:flex;align-items:center;gap:5px;padding:8px 11px;border-bottom:1px solid rgba(255,255,255,.09)}
+      .pv-bar i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.3);display:block}
+      .pv-bar em{margin-left:auto;font-style:normal;font-family:var(--font-d);font-size:9.5px;font-weight:800;letter-spacing:.16em;color:var(--lime)}
+      .pv-screen{padding:13px 14px 15px}
+      .pv-line{height:8px;border-radius:4px;background:rgba(255,255,255,.32);margin-bottom:8px}
+      .pv-line.lime{background:var(--lime);width:56%}
+      .pv-line.w70{width:70%}.pv-line.w44{width:44%}.pv-line.w82{width:82%}
+      .pv-blocks{display:flex;gap:8px;margin-top:4px}
+      .pv-blocks span{flex:1;height:34px;border-radius:7px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.08)}
+      .pv-blocks span.hot{background:rgba(198,245,66,.32);border-color:rgba(198,245,66,.45)}
+      .pv-checks{display:grid;gap:7px;margin-top:2px}
+      .pv-checks span{display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:600;color:rgba(244,243,238,.85)}
+      .pv-checks b{width:16px;height:16px;border-radius:50%;background:var(--lime);color:var(--lime-ink);font-size:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+      .pv-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+      .pv-chips span{font-size:10.5px;font-weight:700;letter-spacing:.05em;color:rgba(244,243,238,.88);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:4px 9px;background:rgba(255,255,255,.06)}
+      .pv-play{
+        position:absolute;right:18px;bottom:38px;z-index:2;
+        width:46px;height:46px;border-radius:50%;border:none;cursor:default;
+        background:var(--lime);color:var(--lime-ink);font-size:15px;padding-left:3px;
+        display:flex;align-items:center;justify-content:center;
+        box-shadow:0 10px 28px rgba(198,245,66,.35);
+      }
+      .pv-play::after{
+        content:"";position:absolute;inset:-7px;border-radius:50%;
+        border:2px solid rgba(198,245,66,.55);animation:pulseRing 2.2s ease-out infinite;
+      }
+      @keyframes pulseRing{0%{transform:scale(.78);opacity:.9}70%{transform:scale(1.12);opacity:0}100%{transform:scale(1.12);opacity:0}}
+      .pv-scrub{position:absolute;left:16px;right:16px;bottom:14px;height:4px;border-radius:99px;background:rgba(255,255,255,.16);overflow:hidden}
+      .pv-scrub i{display:block;height:100%;width:34%;border-radius:99px;background:linear-gradient(90deg,var(--lime),#7ee8c7);animation:scrubMove 6.5s linear infinite}
+      @keyframes scrubMove{0%{width:6%}55%{width:72%}100%{width:6%}}
+      .pv-time{position:absolute;left:16px;bottom:24px;font-family:var(--font-d);font-size:10.5px;font-weight:700;letter-spacing:.12em;color:rgba(244,243,238,.75)}
+      .proc-body{padding:26px 28px 28px}
+      .proc-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:6px}
+      .proc-big{
+        font-family:var(--font-d);font-weight:900;font-size:62px;line-height:.95;letter-spacing:-.01em;
+        color:transparent;-webkit-text-stroke:1.6px rgba(198,245,66,.6);
+      }
+      .proc-kicker{
+        margin:8px 0 0;font-family:var(--font-d);font-size:11.5px;font-weight:800;
+        letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);text-align:right;
+      }
+      .proc-kicker b{display:block;color:var(--lime);font-size:12.5px;margin-top:4px;letter-spacing:.14em}
+      .proc-body h3{font-size:24px;margin-bottom:10px}
+      .proc-body>p{margin:0;color:var(--ink-2);font-size:15.5px}
+      .proc-deliver{
+        display:flex;align-items:center;gap:11px;flex-wrap:wrap;
+        margin-top:19px;padding-top:17px;border-top:1px dashed #2c2c31;
+        font-size:14.5px;color:var(--ink-2);
+      }
+      .proc-deliver .d-tag{
+        font-family:var(--font-d);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+        color:var(--lime-ink);background:var(--lime);border-radius:999px;padding:5px 11px;white-space:nowrap;
+      }
+      .proc-deliver b{color:var(--ink);font-weight:700}
+
+      /* ---------- Services ---------- */
+      .svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+      .svc{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--radius);padding:26px 22px}
+      .svc .ic{
+        width:46px;height:46px;border-radius:12px;background:var(--lime-dim);color:var(--lime);
+        display:flex;align-items:center;justify-content:center;margin-bottom:18px;
+      }
+      .svc .ic svg{width:23px;height:23px}
+      .svc h3{font-size:17.5px;margin-bottom:9px}
+      .svc p{margin:0;font-size:14.5px;color:var(--ink-2)}
+      .svc.video{border-color:rgba(198,245,66,.5);background:linear-gradient(160deg,#171a0c,var(--card) 55%)}
+      .platforms{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:36px}
+      .platforms .pl-lbl{font-family:var(--font-d);font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-right:6px}
+      .platforms span{border:1px solid var(--line);background:var(--bg-3);border-radius:999px;padding:9px 18px;font-weight:700;font-size:14.5px}
+
+      /* ---------- Testimonials — Scrollz style ---------- */
+      .testimonials-scrollz{background:#000 !important;border-top:1px solid #1a1a1a;border-bottom:1px solid #1a1a1a;position:relative;overflow:hidden}
+      .testimonials-scrollz::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:52px 52px;pointer-events:none}
+      .testimonials-scrollz::after{content:"";position:absolute;inset:0;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");pointer-events:none}
+      .testimonials-scrollz .wrap{position:relative;z-index:1}
+      .tst-head{text-align:center;max-width:640px;margin:0 auto 36px}
+      .tst-pill{display:inline-flex;align-items:center;justify-content:center;width:110px;height:32px;background:#fff;color:#000;border-radius:999px;font-family:var(--font-d);font-weight:700;font-size:13px;letter-spacing:.02em;margin-bottom:20px}
+      .tst-head h2{color:#fff;font-size:clamp(36px,5vw,48px);text-align:center}
+      .tst-head p{color:#a3a3a3;margin:14px auto 0;font-size:16.5px;max-width:520px}
+      .tst-layout{display:grid;grid-template-columns:300px 310px 300px;gap:50px;justify-content:center;align-items:start;max-width:1020px;margin:0 auto}
+      .ticker-col{height:525px;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 90px,#000 calc(100% - 90px),transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 90px,#000 calc(100% - 90px),transparent 100%)}
+      .ticker-track{display:flex;flex-direction:column;gap:0;will-change:transform}
+      .tst-set{padding-bottom:18px}
+      .track-up{animation:tickUp 27s linear infinite}
+      .track-down{animation:tickDown 20s linear infinite;transform:translateY(-50%)}
+      @keyframes tickUp{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+      @keyframes tickDown{from{transform:translateY(-50%)}to{transform:translateY(0)}}
+      .tst-card{background:#000;border:1px solid rgba(255,255,255,.17);border-radius:14px;padding:24px;min-height:215px;display:flex;flex-direction:column;flex-shrink:0}
+      .tst-card .stars{color:#f5b921;letter-spacing:3px;font-size:16px;line-height:1}
+      .tst-card .stars .dim{color:rgba(245,185,33,.3)}
+      .tst-card blockquote{margin:14px 0 0;font-size:15.5px;line-height:1.6;color:#fff;font-weight:500;flex:1}
+      .tst-card .tst-div{border:none;border-top:1px solid rgba(255,255,255,.14);margin:16px 0 14px}
+      .tst-foot{display:flex;align-items:center;gap:11px}
+      .tst-ava{width:38px;height:38px;border-radius:50%;background:#1e1e1e;border:1px solid rgba(255,255,255,.2);color:var(--lime);display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-weight:800;font-size:15px;flex-shrink:0}
+      .tst-foot b{display:block;color:#fff;font-size:14.5px;line-height:1.3}
+      .tst-foot span{display:block;color:#8f8f8f;font-size:13px;line-height:1.35}
+      .phone-wrap{display:flex;justify-content:center}
+      .phone{position:relative;width:310px;height:570px;max-width:86vw;aspect-ratio:9/16;border-radius:30px;overflow:hidden;background:#111;flex-shrink:0}
+      .phone video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none;background:#000}
+      .phone video.active{display:block}
+      .phone-progress{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:6px;z-index:6}
+      .pseg{flex:1;height:3px;border-radius:99px;background:rgba(255,255,255,.35);overflow:hidden}
+      .pseg i{display:block;height:100%;width:0%;background:#fff;border-radius:99px}
+      .phone-top-btns{position:absolute;top:26px;right:12px;display:flex;gap:8px;z-index:6}
+      .phone-top-btns button{width:32px;height:32px;border-radius:50%;border:none;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:13px;padding:0}
+      .phone-nav{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:none;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);color:#fff;font-size:20px;cursor:pointer;z-index:6;display:flex;align-items:center;justify-content:center;padding:0;line-height:1}
+      .phone-nav.prev{left:10px}.phone-nav.next{right:10px}
+      .phone-hearts{position:absolute;right:16px;bottom:74px;width:30px;height:130px;z-index:5;pointer-events:none;overflow:visible}
+      .phone-hearts span{position:absolute;bottom:0;right:4px;color:#ff4d6d;font-size:16px;opacity:0;animation:heartFloat 3.6s ease-in infinite}
+      .phone-hearts span:nth-child(2){animation-delay:1.2s;font-size:12px;right:12px}
+      .phone-hearts span:nth-child(3){animation-delay:2.3s;font-size:19px;right:0}
+      @keyframes heartFloat{0%{transform:translateY(0) scale(.7);opacity:0}18%{opacity:.95}100%{transform:translateY(-110px) scale(1.05);opacity:0}}
+      .phone-cap{position:absolute;left:14px;right:14px;bottom:14px;z-index:5;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+      .phone-cap b{display:block;font-family:var(--font-d);font-size:14.5px}
+      .phone-cap span{font-size:12.5px;color:rgba(255,255,255,.85)}
+      .tst-cta{margin-top:44px;display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;text-align:center}
+      .tst-cta p{margin:0;font-family:var(--font-d);font-weight:700;font-size:19px;color:#fff}
+      @media (max-width:1020px){
+        .tst-layout{grid-template-columns:280px 300px 280px;gap:28px}
+        .ticker-col{height:500px}
+      }
+      @media (max-width:900px){
+        .tst-layout{display:flex;flex-direction:column;align-items:center;gap:30px;max-width:460px}
+        .phone-wrap{order:-1}
+        .ticker-col{height:auto;overflow:visible;-webkit-mask-image:none;mask-image:none;width:100%;max-width:400px}
+        .ticker-track{animation:none !important;transform:none !important}
+        .ticker-track .dup-set{display:none}
+      }
+
+      /* ---------- FAQ ---------- */
+      .faq-list{max-width:820px}
+      .faq-item{border:1px solid var(--line-soft);border-radius:var(--radius);background:var(--card);margin-bottom:12px;overflow:hidden}
+      .faq-q{
+        width:100%;background:none;border:none;color:var(--ink);cursor:pointer;text-align:left;
+        font-family:var(--font-d);font-weight:700;font-size:16.5px;line-height:1.4;
+        padding:20px 22px;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px;
+      }
+      .faq-q .chev{color:var(--lime);font-size:20px;font-weight:900;transition:transform .2s ease;flex-shrink:0}
+      .faq-item.open .faq-q .chev{transform:rotate(45deg)}
+      .faq-a{display:none;padding:0 22px 22px;color:var(--ink-2);font-size:15.5px}
+      .faq-item.open .faq-a{display:block}
+      .faq-a p{margin:0}
+
+      /* ---------- Contact ---------- */
+      .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start}
+      .contact-info p{color:var(--ink-2);font-size:17px;margin:14px 0 26px}
+      .contact-rows{display:grid;gap:14px}
+      .contact-row{display:flex;gap:14px;align-items:center;text-decoration:none;background:var(--card);border:1px solid var(--line-soft);border-radius:var(--radius);padding:18px 20px;min-height:64px}
+      .contact-row:hover{border-color:var(--lime)}
+      .contact-row .ic{width:42px;height:42px;border-radius:11px;background:var(--lime-dim);color:var(--lime);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+      .contact-row .ic svg{width:20px;height:20px}
+      .contact-row small{display:block;color:var(--ink-3);font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+      .contact-row b{font-size:16px;word-break:break-all}
+      form{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--radius);padding:28px}
+      .field{margin-bottom:16px}
+      label{display:block;font-family:var(--font-d);font-weight:700;font-size:13.5px;margin-bottom:7px}
+      input,select,textarea{
+        width:100%;background:var(--bg-2);border:1px solid var(--line);border-radius:10px;
+        color:var(--ink);font-family:var(--font-b);font-size:15.5px;padding:13px 14px;min-height:48px;
+      }
+      textarea{min-height:110px;resize:vertical}
+      input:focus,select:focus,textarea:focus{outline:2px solid var(--lime);outline-offset:1px;border-color:transparent}
+      form .btn{width:100%;justify-content:center}
+      .form-note{font-size:13px;color:var(--ink-3);margin:12px 0 0;text-align:center}
+      .form-error{display:none;font-size:14px;color:#ff9a9a;margin:12px 0 0;text-align:center;font-weight:600}
+      .form-error.show{display:block}
+      .form-status{display:none;font-size:14px;color:var(--lime);margin:12px 0 0;text-align:center;font-weight:600}
+      .form-status.show{display:block}
+
+      /* ---------- Footer ---------- */
+      footer{border-top:1px solid var(--line-soft);padding:52px 0 34px;background:var(--bg-2)}
+      .foot-grid{display:flex;justify-content:space-between;gap:34px;flex-wrap:wrap}
+      .foot-grid .tag{color:var(--ink-2);margin-top:12px;max-width:340px;font-size:15px}
+      .foot-links{display:flex;gap:52px;flex-wrap:wrap}
+      .foot-links h4{font-family:var(--font-d);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);margin:0 0 14px}
+      .foot-links a{display:flex;align-items:center;min-height:36px;text-decoration:none;color:var(--ink-2);font-size:15px;font-weight:600}
+      .foot-links a:hover{color:var(--lime)}
+      .foot-bottom{border-top:1px solid var(--line-soft);margin-top:40px;padding-top:24px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--ink-3);font-size:13.5px}
+
+      .reveal{opacity:1;transform:none}
+
+      @media (max-width:1020px){
+        .grid{grid-template-columns:repeat(2,1fr)}
+        .svc-grid{grid-template-columns:repeat(2,1fr)}
+        .proc-card{width:calc(50% - 40px)}
+        .proc-visual{height:196px}
+        .video-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:36px}
+        .photo-card{position:static;top:auto}
+        .reels{grid-template-columns:repeat(2,1fr)}
+        .stats{grid-template-columns:repeat(2,1fr)}
+      }
+      @media (max-width:760px){
+        header{top:8px;padding:0 10px}
+        .nav{height:60px;padding:6px 6px 6px 14px !important;border-radius:999px}
+        .nav-links{display:none}
+        .burger{display:flex}
+        .section{padding:68px 0}
+        .proc-track{left:25px;transform:none}
+        .proc-dot{left:25px;width:50px;height:50px}
+        .proc-card,.proc-step.flip .proc-card{width:calc(100% - 66px);margin-left:66px}
+        .proc-step{padding:20px 0 36px}
+        .proc-step::before{width:220px;height:220px;left:auto;right:-40px}
+        .proc-visual{height:188px}
+        .pv-frame{width:min(76%,280px)}
+        .hero{padding-top:68px}
+        .hero h1{font-size:clamp(38px,11vw,52px)}
+        .hero .sub{font-size:17.5px;line-height:1.7;margin-top:24px}
+        .hero-tag{max-width:100%;padding:9px 15px;font-size:13px}
+        .trust{gap:8px;margin-top:34px}
+        .trust>span{padding:9px 14px;font-size:13.5px}
+        .showcase{grid-template-columns:1fr;padding-top:30px;padding-bottom:68px}
+        .grid,.tst-grid{grid-template-columns:1fr}
+        .reels{grid-template-columns:1fr 1fr;gap:12px;margin-top:36px}
+        .reel-meta h3{font-size:14px}
+        .reel-info h3{font-size:15px}
+      }
+      @media (max-width:520px){
+        .svc-grid{grid-template-columns:1fr}
+        .proc-big{font-size:50px}
+        .proc-body{padding:22px 20px 24px}
+        .reels{grid-template-columns:1fr;max-width:460px;margin-left:auto;margin-right:auto}
+        .logo-nav{height:32px}
+        .logo-foot{height:48px}
+        .reel-meta p{display:block}
+        .hero-ctas .btn{flex:1 1 240px;justify-content:center}
+      }
+      @media (prefers-reduced-motion: reduce){
+        html{scroll-behavior:auto}
+        .reveal{opacity:1;transform:none;transition:none}
+        .proc-timeline.armed .proc-step,.proc-timeline.armed .proc-visual,.proc-timeline.armed .proc-body{opacity:1;transform:none}
+        *{transition:none!important;animation:none!important}
+      }
+    </style>
+  </head>
+  <body>
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+    <!-- ================= NAV ================= -->
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="#top" aria-label="Nexus Digital Service home">
+          <img class="logo-nav" src="assets/logo.png" alt="Nexus Digital" width="1610" height="356" />
+        </a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="#projects">Projects</a>
+          <a href="#video">AI Video</a>
+          <a href="#about">About</a>
+          <a href="#process">Process</a>
+          <a href="#services">Services</a>
+          <a href="#testimonials">Reviews</a>
+          <a href="#faq">FAQ</a>
+          <a class="nav-cta" href="https://calendly.com/nexusdigitalhub61/30min" target="_blank" rel="noopener">Free Consultation</a>
+        </nav>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+        <a href="#projects">Projects</a>
+        <a href="#video">AI Video</a>
+        <a href="#about">About</a>
+        <a href="#process">Process</a>
+        <a href="#services">Services</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://calendly.com/nexusdigitalhub61/30min" target="_blank" rel="noopener">Book a Free Consultation</a>
+      </nav>
+    </header>
+
+    <main id="top">
+
+      <!-- ================= HERO ================= -->
+      <section class="hero" id="heroSection">
+        <canvas class="hero-smoke" id="heroSmokeCanvas" aria-hidden="true"></canvas>
+        <div class="wrap">
+          <p class="hero-tag"><span class="dot"></span> Website Design and AI Video Studio, available for new projects</p>
+          <h1>Websites That Turn Visitors Into <span class="hl">Customers</span></h1>
+          <p class="sub">I design fast, refined websites for ambitious startups, small businesses and brands ready to grow, and I create AI cinematic and UGC videos that stop the scroll. With 7+ years of experience across WordPress, Wix, Squarespace and Framer, I turn your story into a site and content that look sharp and convert.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-lime" href="#projects">View My Work <span class="arr">→</span></a>
+            <a class="btn btn-ghost" href="https://calendly.com/nexusdigitalhub61/30min" target="_blank" rel="noopener">Book a Free Consultation</a>
+          </div>
+          <div class="trust">
+            <span><span class="stars">★★★★★</span> <b>5-Star Rated</b> on Upwork, Fiverr and Contra</span>
+            <span><b>7+ Years</b> of Experience</span>
+            <span><b>100+ Websites</b> Delivered</span>
+          </div>
+          <div class="showcase">
+            <div class="mock">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="url url-text">sneakysingers.co.uk</span></div>
+              <div class="hero-feat">
+                <img src="assets/project-sneaky.jpg" alt="Sneaky Singers website" />
+                <div class="hero-feat-body">
+                  <h3>Sneaky Singers</h3>
+                  <p>Singing waiters who blend in as waiters, then surprise guests with a high-energy 45-minute performance.</p>
+                  <a class="btn btn-ghost btn-small" href="https://sneakysingers.co.uk" target="_blank" rel="noopener">View Live Site <span class="arr">&rarr;</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="mock reel-mini">
+              <div class="mock-bar"><i></i><i></i><i></i></div>
+              <div class="video-wrap hero-video-wrap">
+                <video class="hero-video" src="assets/car-detailing-ai-visual.mp4" poster="assets/car-detailing-ai-visual-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Car Detailing x AI Visual Storytelling — ceramic coating on a blue Porsche, water beading, 19.5 seconds"></video>
+                <button class="unmute-btn" type="button" data-unmute aria-label="Unmute Car Detailing video">🔊 Tap to unmute</button>
+              </div>
+              <div class="reel-cap">
+                <b>AI Cinematic Video</b> Brand films and UGC, ready in 48 to 72 hours
+                <br />
+                <a class="ig-link" href="https://www.instagram.com/p/Db79l2vx9Rm/" target="_blank" rel="noopener">Watch on Instagram <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PROJECTS ================= -->
+      <section class="section" id="projects">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="eyebrow">Selected Work</p>
+            <h2>Real Websites I&rsquo;ve Built</h2>
+            <p>Six live client websites — from singing waiters in the UK and an online high school in Chicago to hand therapy in Rotterdam, architecture, pizza in Georgia and youth travel. Tap any project to visit the live site.</p>
+          </div>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="startups">Startups</button>
+            <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+            <button class="filter-btn" data-filter="elearning">E-learning</button>
+            <button class="filter-btn" data-filter="service">Service Business</button>
+            <button class="filter-btn" data-filter="travel">Travel</button>
+          </div>
+          <div class="grid" id="projectGrid">
+            <article class="card" data-cat="service">
+              <div class="project-thumb"><img src="assets/project-sneaky.jpg" alt="Bride and groom sharing a kiss at their wedding, from the Sneaky Singers website" loading="lazy" /><span class="proj-badge"><b>UK</b> &middot; Entertainment</span></div>
+              <div class="card-body">
+                <div class="card-top"><h3>Sneaky Singers</h3><span class="platform">WordPress</span></div>
+                <p>Singing waiters who blend in as waiters, then surprise guests with a high-energy 45-minute performance. Weddings, parties and corporate events across England and Wales, with Silver, Gold and Platinum packages.</p>
+                <div class="tags"><span>Entertainment</span><span>Booking</span><span>WordPress</span></div>
+                <a class="btn btn-ghost btn-small" href="https://sneakysingers.co.uk" target="_blank" rel="noopener">View Live Site <span class="arr">&rarr;</span></a>
+              </div>
+            </article>
+            <article class="card" data-cat="elearning">
+              <div class="project-thumb"><img class="pos-top" src="assets/project-caprice.jpg" alt="Portrait representing Caprice Carthans Academy, an online adult high school in Chicago" loading="lazy" /><span class="proj-badge"><b>USA</b> &middot; E-Learning</span></div>
+              <div class="card-body">
+                <div class="card-top"><h3>Caprice Carthans Academy</h3><span class="platform">WordPress</span></div>
+                <p>Online adult high school in Chicago — earn a diploma in 6 to 12 months, 100% online and flexible, transfer up to 16 credits, with Student Success Coach support throughout.</p>
+                <div class="tags"><span>E-Learning</span><span>LMS</span><span>WordPress</span></div>
+                <a class="btn btn-ghost btn-small" href="https://capricecarthansacademy.com" target="_blank" rel="noopener">View Live Site <span class="arr">&rarr;</span></a>
+              </div>
+            </article>
+            <article class="card" data-cat="service">
+              <div class="project-thumb"><img src="assets/project-ergo.jpg" alt="Therapist supporting a client with a walker at Ergo Hands-On ergotherapy practice in Rotterdam" loading="lazy" /><span class="proj-badge"><b>Netherlands</b> &middot; Healthcare</span></div>
+              <div class="card-body">
+                <div class="card-top"><h3>Ergo Hands-On</h3><span class="platform">WordPress</span></div>
+                <p>Ergotherapy and hand therapy practice in Rotterdam by Sara Agbegnon, certified hand therapist CHT-NL. Personal treatment at home or in the practice, with no waiting lists. Site in Dutch.</p>
+                <div class="tags"><span>Healthcare</span><span>Service Business</span><span>WordPress</span></div>
+                <a class="btn btn-ghost btn-small" href="https://ergohandson.nl" target="_blank" rel="noopener">View Live Site <span class="arr">&rarr;</span></a>
+              </div>
+            </article>
+            <article class="card" data-cat="service">
+              <div class="project-thumb"><img src="assets/project-mrarch.png" alt="Modern architecture rendering and site plan from MR Architecture" loading="lazy" /><span class="proj-badge"><b>USA</b> &middot; Architecture</span></div>
+              <div class="card-body">
+                <div class="card-top"><h3>MR Architecture</h3><span class="platform">WordPress</span></div>
+                <p>Architecture and development firm founded by Matthew Rodgers — &ldquo;Designed to Perform.&rdquo; Responsive, hands-on service from concept through construction, with a developer mindset on zoning, parking and permitting to maximise project value.</p>
+                <div class="tags"><span>Professional Services</span><span>Architecture</span><span>WordPress</span></div>
+                <a class="btn btn-ghost btn-small" href="https://mrarchitecture.com" target="_blank" rel="noopener">View Live Site <span class="arr">&rarr;</span></a>
+              </div>
+            </article>
+            <article class="card" data-cat="ecommerce">
+              <div class="project-thumb"><img src="assets/project-pizza.jpg" alt="Overhead table with Greek pizza, Buffalo chicken pizza, pasta, wings and calzone at Connecticut Pizza and Pasta" loading="lazy" /><span class="proj-badge"><b>USA</b> &middot; Restaurant</span></div>
+              <div class="card-body">
+                <div class="card-top"><h3>Connecticut Pizza &amp; Pasta</h3><span class="platform">Online Ordering</span></div>
+                <p>Best pizza in Lawrenceville, GA — 1215 Scenic Hwy S. Known for Greek, Buffalo Chicken, Jerk Chicken and New Haven-style pizza, plus calzone, pasta and wings, for lunch and dinner, delivery and takeout.</p>
+                <div class="tags"><span>Restaurant</span><span>Online Ordering</span><span>Food</span></div>
+                <a class="btn btn-ghost btn-small" href="https://connecticutpizzaandpasta.com" target="_blank" rel="noopener">View Live Site <span class="arr">&rarr;</span></a>
+              </div>
+            </article>
+            <article class="card" data-cat="service travel">
+              <div class="project-thumb"><img src="assets/project-afro.jpg" alt="Young musicians playing traditional Garifuna drums in Belize, from AfroGlobal Travel" loading="lazy" /><span class="proj-badge"><b>USA</b> &middot; Travel / Nonprofit</span></div>
+              <div class="card-body">
+                <div class="card-top"><h3>AfroGlobal Travel</h3><span class="platform">WordPress</span></div>
+                <p>Immersive travel for Black youth connecting with African and Indigenous communities across Latin America — Spanish immersion, environmental sustainability projects, cultural immersion and leadership training. Founded by Marlena Mitchell.</p>
+                <div class="tags"><span>Travel</span><span>Nonprofit</span><span>WordPress</span></div>
+                <a class="btn btn-ghost btn-small" href="https://afroglobaltravel.com/" target="_blank" rel="noopener">View Live Site <span class="arr">&rarr;</span></a>
+              </div>
+            </article>
+          </div>
+          <div class="sec-cta reveal">
+            <p>Want a website like this?</p>
+            <a class="btn btn-lime" href="https://www.instagram.com/nexusdigitalhurb/" target="_blank" rel="noopener">Let&rsquo;s Talk <span class="arr">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= AI VIDEO ================= -->
+      <section class="section alt" id="video">
+        <div class="wrap">
+          <div class="video-grid">
+            <div class="reveal">
+              <p class="eyebrow">AI Video Creator</p>
+              <h2>AI Videos That Stop the Scroll and Sell</h2>
+              <p style="color:var(--ink-2);margin:16px 0 0">Your website brings people in. Video makes them stay, trust you and buy. I create and edit AI powered video content for businesses that want a strong presence on Instagram, TikTok and YouTube without a film crew or a big production budget.</p>
+              <ul class="deliver">
+                <li><span><b>AI cinematic videos</b> for brand stories, product launches and promos</span></li>
+                <li><span><b>AI UGC videos</b> that feel natural and are built for ads and social proof</span></li>
+                <li><span><b>Short form video editing</b> for Reels, TikTok and YouTube Shorts</span></li>
+                <li><span><b>Scripts and hooks</b> written to hold attention in the first three seconds</span></li>
+                <li><span><b>Captions, colour and audio</b> polished on every single video</span></li>
+              </ul>
+              <p class="turnaround">⚡ Most videos delivered in 48 to 72 hours</p>
+              <div style="margin-top:26px">
+                <a class="btn btn-lime" href="mailto:nexusdigitalhub61@gmail.com?subject=AI%20Video%20Order%20-%20Nexus%20Digital%20Hub">Order a Video <span class="arr">→</span></a>
+              </div>
+            </div>
+            <div class="reels reveal" aria-label="AI video work by Nexus Digital Service">
+              <article class="reel reel-real reel-featured">
+                <span class="reel-badge">Featured</span>
+                <span class="reel-duration">0:10 · 9:16</span>
+                <div class="video-wrap">
+                  <video class="is-vertical" src="assets/vape-store-ai-cinematic.mp4" poster="assets/vape-store-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Vape Store x AI Cinematic Concept — WAKA AI UGC style product video, 10 seconds"></video>
+                  <button class="unmute-btn" type="button" data-unmute aria-label="Unmute Vape Store video">🔊 Tap to unmute</button>
+                </div>
+                <div class="reel-info">
+                  <span class="fmt">AI Cinematic · UGC Style</span>
+                  <h3>Vape Store x AI Cinematic Concept</h3>
+                  <p>WAKA — AI UGC style product video, 10 seconds.</p>
+                  <p class="unmute-hint">Plays muted — use the controls or tap to unmute for sound.</p>
+                  <a class="ig-link" href="https://www.instagram.com/p/DeUL5yWiE88/" target="_blank" rel="noopener">Watch on Instagram <span aria-hidden="true">→</span></a>
+                </div>
+              </article>
+              <article class="reel reel-real">
+                <span class="reel-duration">0:19 · 9:16</span>
+                <div class="video-wrap">
+                  <video class="is-vertical" src="assets/car-detailing-ai-visual.mp4" poster="assets/car-detailing-ai-visual-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Car Detailing x AI Visual Storytelling — ceramic coating on a blue Porsche, water beading, 19.5 seconds"></video>
+                  <button class="unmute-btn" type="button" data-unmute aria-label="Unmute Car Detailing video">🔊 Tap to unmute</button>
+                </div>
+                <div class="reel-info">
+                  <span class="fmt">AI Visual Storytelling</span>
+                  <h3>Car Detailing x AI Visual Storytelling</h3>
+                  <p>Ceramic coating on a blue Porsche, water beading, 19.5 seconds.</p>
+                  <p class="unmute-hint">Plays muted — use the controls or tap to unmute for sound.</p>
+                  <a class="ig-link" href="https://www.instagram.com/reel/Db79l2vx9Rm/" target="_blank" rel="noopener">Watch on Instagram <span aria-hidden="true">→</span></a>
+                </div>
+              </article>
+              <article class="reel reel-real">
+                <span class="reel-duration">0:29 · 16:9</span>
+                <div class="video-wrap">
+                  <video class="is-landscape" src="assets/glowaura-beauty-salon-ai-cinematic.mp4" poster="assets/glowaura-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="GlowAura Beauty Salon x AI Cinematic Concept — AI cinematic brand video for a beauty salon and spa, 29 seconds, ending with Book Your Appointment"></video>
+                  <button class="unmute-btn" type="button" data-unmute aria-label="Unmute GlowAura Beauty Salon video">🔊 Tap to unmute</button>
+                </div>
+                <div class="reel-info">
+                  <span class="fmt">AI Cinematic · Brand Video</span>
+                  <h3>GlowAura Beauty Salon x AI Cinematic Concept</h3>
+                  <p>AI cinematic brand video for a beauty salon and spa, 29 seconds, ending with Book Your Appointment.</p>
+                  <p class="unmute-hint">Plays muted — use the controls or tap to unmute for sound.</p>
+                </div>
+              </article>
+              <article class="reel reel-real">
+                <span class="reel-duration">0:30 · 16:9</span>
+                <div class="video-wrap">
+                  <video class="is-landscape" src="assets/car-wash-autoclean-ai-cinematic.mp4" poster="assets/car-wash-autoclean-ai-cinematic-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Car Wash x AI Cinematic Concept — AutoClean, a woman washing a silver SUV, 30 seconds"></video>
+                  <button class="unmute-btn" type="button" data-unmute aria-label="Unmute Car Wash video">🔊 Tap to unmute</button>
+                </div>
+                <div class="reel-info">
+                  <span class="fmt">AI Cinematic</span>
+                  <h3>Car Wash x AI Cinematic Concept</h3>
+                  <p>AutoClean — a woman washing a silver SUV, 30 seconds.</p>
+                  <p class="unmute-hint">Plays muted — use the controls or tap to unmute for sound.</p>
+                  <a class="ig-link" href="https://www.instagram.com/reel/Db77o0PRyqJ/" target="_blank" rel="noopener">Watch on Instagram <span aria-hidden="true">→</span></a>
+                </div>
+              </article>
+              <article class="reel reel-real">
+                <span class="reel-duration">0:28 · 16:9</span>
+                <div class="video-wrap">
+                  <video class="is-landscape" src="assets/roofing-808-maui-ai-video.mp4" poster="assets/roofing-808-maui-ai-video-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Roofing 808 Maui and Waterproofing x AI Video Concept — educational roofing video, 28.6 seconds"></video>
+                  <button class="unmute-btn" type="button" data-unmute aria-label="Unmute Roofing 808 Maui video">🔊 Tap to unmute</button>
+                </div>
+                <div class="reel-info">
+                  <span class="fmt">AI Video · Educational</span>
+                  <h3>Roofing 808 Maui and Waterproofing x AI Video Concept</h3>
+                  <p>Educational roofing video, 28.6 seconds.</p>
+                  <p class="unmute-hint">Plays muted — use the controls or tap to unmute for sound.</p>
+                  <a class="ig-link" href="https://www.instagram.com/reel/DcUSdK1x1Zb/" target="_blank" rel="noopener">Watch on Instagram <span aria-hidden="true">→</span></a>
+                </div>
+              </article>
+              <article class="reel reel-real">
+                <span class="reel-duration">0:10 · 16:9</span>
+                <div class="video-wrap">
+                  <video class="is-wide" src="assets/ai-ugc-bcp157-peptide.mp4" poster="assets/ai-ugc-bcp157-peptide-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="AI UGC x BCP-157 Peptide — a woman in a kitchen holding a peptide bottle, 10 seconds"></video>
+                  <button class="unmute-btn" type="button" data-unmute aria-label="Unmute BCP-157 Peptide UGC video">🔊 Tap to unmute</button>
+                </div>
+                <div class="reel-info">
+                  <span class="fmt">AI UGC</span>
+                  <h3>AI UGC x BCP-157 Peptide</h3>
+                  <p>A woman in a kitchen holding a peptide bottle, 10 seconds.</p>
+                  <p class="unmute-hint">Plays muted — use the controls or tap to unmute for sound.</p>
+                  <a class="ig-link" href="https://www.instagram.com/reel/Db4eyFnIOnO/" target="_blank" rel="noopener">Watch on Instagram <span aria-hidden="true">→</span></a>
+                </div>
+              </article>
+              <article class="reel reel-real">
+                <span class="reel-duration">0:10 · 16:9</span>
+                <div class="video-wrap">
+                  <video class="is-wide" src="assets/ai-ugc-influencer-concept.mp4" poster="assets/ai-ugc-influencer-concept-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="AI UGC Influencer Concept — humorous AI persona video, a woman in a car joking that she is an AI created by God, 10 seconds"></video>
+                  <button class="unmute-btn" type="button" data-unmute aria-label="Unmute AI UGC Influencer Concept video">🔊 Tap to unmute</button>
+                </div>
+                <div class="reel-info">
+                  <span class="fmt">AI UGC · Persona</span>
+                  <h3>AI UGC Influencer Concept</h3>
+                  <p>Humorous AI persona video — a woman in a car joking that she is an AI created by God, 10 seconds.</p>
+                  <p class="unmute-hint">Plays muted — use the controls or tap to unmute for sound.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ABOUT ================= -->
+      <section class="section" id="about">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="eyebrow">About Me</p>
+            <h2>Hi, I&rsquo;m Emmanuel, the Face Behind Nexus Digital Service</h2>
+          </div>
+          <div class="about-grid">
+            <aside class="photo-card reveal">
+              <img src="assets/emmanuel.jpg" alt="Portrait of Emmanuel, founder of Nexus Digital Service" width="132" height="132" />
+              <p class="name">Emmanuel</p>
+              <p class="role">Website Designer and AI Video Creator</p>
+              <p class="about-intro">Websites and AI videos that turn visitors into customers.</p>
+              <div class="pills"><span>WordPress</span><span>Wix</span><span>Squarespace</span><span>Framer</span><span>AI Video</span></div>
+              <div class="stats">
+                <div class="stat"><p class="num">7+</p><p class="lbl">Years of Experience</p></div>
+                <div class="stat"><p class="num">100+</p><p class="lbl">Websites Designed</p></div>
+                <div class="stat"><p class="num">4</p><p class="lbl">Platforms Mastered</p></div>
+                <div class="stat"><p class="num">5.0★</p><p class="lbl">Average Client Rating</p></div>
+              </div>
+              <div class="about-cta">
+                <a class="btn btn-lime" href="mailto:nexusdigitalhub61@gmail.com?subject=New%20Project%20-%20Nexus%20Digital%20Hub">Let&rsquo;s Build Something Together <span class="arr">→</span></a>
+              </div>
+            </aside>
+            <div class="about-copy reveal">
+              <div class="about-block">
+                <h3>My Story</h3>
+                <p>I have spent the last 7+ years helping businesses turn their ideas into websites that actually work, for their customers and for their bottom line. From early stage startups needing a first impression that builds trust, to established brands needing a redesign that keeps up with growth, I bring the same level of care to every project.</p>
+                <p>Over that time I have designed 100+ websites, learning what makes a visitor stay, trust a business and take the next step — whether that is sending an enquiry, booking a service or placing an order.</p>
+              </div>
+              <div class="about-block">
+                <h3>What I Specialise In</h3>
+                <p>I specialize in <b>WordPress, Wix, Squarespace and Framer</b>, which means I can recommend the right platform for your goals and budget instead of forcing every client into the same box. Whether it is a lead generating site for a professional service, a learning platform powered by an LMS plugin, or a full e-commerce store, I design with one goal in mind: <b>making sure your website works as hard as you do.</b></p>
+                <p>That covers startup websites, professional service websites, small business websites, e-learning websites with an LMS, e-commerce stores and website redesigns — each one fully responsive and set up with SEO foundations from day one.</p>
+              </div>
+              <div class="about-block">
+                <h3>How I Work With Clients</h3>
+                <p>Every project starts with a conversation about your business, your goals and who your website needs to speak to. From there I map out the structure and create a design concept for you to approve, build the site fully responsive and optimised for speed and SEO, then refine every detail with you until it feels exactly right.</p>
+                <p>Once your website goes live, I provide guidance and optional ongoing support, so you feel confident managing it going forward. No confusing jargon and no guesswork — just a clear path from where you are now to a website you are proud of.</p>
+              </div>
+              <div class="about-block">
+                <h3>Why Nexus Digital Service</h3>
+                <p>Alongside websites, I create <b>AI cinematic and UGC videos</b> that help the same businesses get seen on social media, so your brand looks consistent and professional everywhere a customer finds you. Most videos are delivered in 48 to 72 hours, with scripts, captions, colour and audio polished on every one.</p>
+                <p>I have built my reputation one project at a time as a freelancer on Upwork, Fiverr and Contra, earning multiple 5 star reviews from clients across industries. Today, that same commitment to quality, communication and results lives at the heart of Nexus Digital Service.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PROCESS ================= -->
+      <section class="section alt process-section" id="process">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="eyebrow">How I Work</p>
+            <h2>A Simple, Transparent Process From Idea to Launch</h2>
+            <p>No confusing jargon and no guesswork, just a clear path from where you are now to a website you are proud of. Scroll through each step below.</p>
+          </div>
+
+          <div class="proc-timeline" id="procTimeline">
+            <div class="proc-track" aria-hidden="true"><span class="proc-fill" id="procFill"></span></div>
+
+            <article class="proc-step">
+              <span class="proc-dot" aria-hidden="true">01</span>
+              <div class="proc-card">
+                <div class="proc-visual pv-1" aria-hidden="true">
+                  <span class="pv-base"></span><span class="pv-blob b1"></span><span class="pv-blob b2"></span><span class="pv-blob b3"></span>
+                  <div class="pv-frame">
+                    <div class="pv-bar"><i></i><i></i><i></i><em>DISCOVERY CALL</em></div>
+                    <div class="pv-screen">
+                      <div class="pv-line lime"></div><div class="pv-line w82"></div><div class="pv-line w44"></div>
+                      <div class="pv-chips"><span>Your goals</span><span>Your audience</span><span>Your offer</span></div>
+                    </div>
+                  </div>
+                  <span class="pv-play">▶</span>
+                  <span class="pv-time">STEP 01 · BRIEF</span>
+                  <span class="pv-scrub"><i></i></span>
+                </div>
+                <div class="proc-body">
+                  <div class="proc-head">
+                    <span class="proc-big" aria-hidden="true">01</span>
+                    <p class="proc-kicker">Step One<b>Discover</b></p>
+                  </div>
+                  <h3>Discover</h3>
+                  <p>We start with a conversation about your business, your goals and who your website needs to speak to. This shapes everything that follows.</p>
+                  <p class="proc-deliver"><span class="d-tag">You get</span><span><b>A clear project brief</b> — goals, audience and direction agreed before any design begins.</span></p>
+                </div>
+              </div>
+            </article>
+
+            <article class="proc-step flip">
+              <span class="proc-dot" aria-hidden="true">02</span>
+              <div class="proc-card">
+                <div class="proc-visual pv-2" aria-hidden="true">
+                  <span class="pv-base"></span><span class="pv-blob b1"></span><span class="pv-blob b2"></span><span class="pv-blob b3"></span>
+                  <div class="pv-frame">
+                    <div class="pv-bar"><i></i><i></i><i></i><em>DESIGN CONCEPT</em></div>
+                    <div class="pv-screen">
+                      <div class="pv-line lime"></div>
+                      <div class="pv-blocks"><span class="hot"></span><span></span><span></span></div>
+                      <div class="pv-blocks"><span></span><span class="hot"></span></div>
+                    </div>
+                  </div>
+                  <span class="pv-play">▶</span>
+                  <span class="pv-time">STEP 02 · DESIGN</span>
+                  <span class="pv-scrub"><i></i></span>
+                </div>
+                <div class="proc-body">
+                  <div class="proc-head">
+                    <span class="proc-big" aria-hidden="true">02</span>
+                    <p class="proc-kicker">Step Two<b>Plan &amp; Design</b></p>
+                  </div>
+                  <h3>Plan and Design</h3>
+                  <p>I map out your site structure and create a design concept tailored to your brand, built for clarity, conversions and a great user experience.</p>
+                  <p class="proc-deliver"><span class="d-tag">You get</span><span><b>A design concept and site map</b> — the full look and structure to approve before build.</span></p>
+                </div>
+              </div>
+            </article>
+
+            <article class="proc-step">
+              <span class="proc-dot" aria-hidden="true">03</span>
+              <div class="proc-card">
+                <div class="proc-visual pv-3" aria-hidden="true">
+                  <span class="pv-base"></span><span class="pv-blob b1"></span><span class="pv-blob b2"></span><span class="pv-blob b3"></span>
+                  <div class="pv-frame">
+                    <div class="pv-bar"><i></i><i></i><i></i><em>IN BUILD</em></div>
+                    <div class="pv-screen">
+                      <div class="pv-line w70"></div><div class="pv-line lime"></div><div class="pv-line w82"></div>
+                      <div class="pv-chips"><span>Mobile</span><span>Tablet</span><span>Desktop</span><span>SEO ready</span></div>
+                    </div>
+                  </div>
+                  <span class="pv-play">▶</span>
+                  <span class="pv-time">STEP 03 · BUILD</span>
+                  <span class="pv-scrub"><i></i></span>
+                </div>
+                <div class="proc-body">
+                  <div class="proc-head">
+                    <span class="proc-big" aria-hidden="true">03</span>
+                    <p class="proc-kicker">Step Three<b>Build</b></p>
+                  </div>
+                  <h3>Build</h3>
+                  <p>Your design comes to life on the right platform for your needs, fully responsive and optimized for speed and SEO.</p>
+                  <p class="proc-deliver"><span class="d-tag">You get</span><span><b>A fully responsive website</b> — built, connected and tested on every screen size.</span></p>
+                </div>
+              </div>
+            </article>
+
+            <article class="proc-step flip">
+              <span class="proc-dot" aria-hidden="true">04</span>
+              <div class="proc-card">
+                <div class="proc-visual pv-4" aria-hidden="true">
+                  <span class="pv-base"></span><span class="pv-blob b1"></span><span class="pv-blob b2"></span><span class="pv-blob b3"></span>
+                  <div class="pv-frame">
+                    <div class="pv-bar"><i></i><i></i><i></i><em>YOUR REVIEW</em></div>
+                    <div class="pv-screen">
+                      <div class="pv-checks">
+                        <span><b>✓</b> Homepage polish</span>
+                        <span><b>✓</b> Copy and images refined</span>
+                        <span><b>✓</b> Final details checked</span>
+                      </div>
+                    </div>
+                  </div>
+                  <span class="pv-play">▶</span>
+                  <span class="pv-time">STEP 04 · REFINE</span>
+                  <span class="pv-scrub"><i></i></span>
+                </div>
+                <div class="proc-body">
+                  <div class="proc-head">
+                    <span class="proc-big" aria-hidden="true">04</span>
+                    <p class="proc-kicker">Step Four<b>Review &amp; Refine</b></p>
+                  </div>
+                  <h3>Review and Refine</h3>
+                  <p>You review the site, share feedback, and I fine tune every detail until it feels exactly right.</p>
+                  <p class="proc-deliver"><span class="d-tag">You get</span><span><b>A refined final version</b> — your feedback applied, detail by detail, ready for launch.</span></p>
+                </div>
+              </div>
+            </article>
+
+            <article class="proc-step">
+              <span class="proc-dot" aria-hidden="true">05</span>
+              <div class="proc-card">
+                <div class="proc-visual pv-5" aria-hidden="true">
+                  <span class="pv-base"></span><span class="pv-blob b1"></span><span class="pv-blob b2"></span><span class="pv-blob b3"></span>
+                  <div class="pv-frame">
+                    <div class="pv-bar"><i></i><i></i><i></i><em>NOW LIVE</em></div>
+                    <div class="pv-screen">
+                      <div class="pv-line lime"></div><div class="pv-line w70"></div>
+                      <div class="pv-chips"><span>● Live</span><span>Guidance included</span><span>Support on hand</span></div>
+                    </div>
+                  </div>
+                  <span class="pv-play">▶</span>
+                  <span class="pv-time">STEP 05 · LAUNCH</span>
+                  <span class="pv-scrub"><i></i></span>
+                </div>
+                <div class="proc-body">
+                  <div class="proc-head">
+                    <span class="proc-big" aria-hidden="true">05</span>
+                    <p class="proc-kicker">Step Five<b>Launch &amp; Support</b></p>
+                  </div>
+                  <h3>Launch and Support</h3>
+                  <p>Your website goes live. I provide guidance and optional ongoing support so you feel confident managing it going forward.</p>
+                  <p class="proc-deliver"><span class="d-tag">You get</span><span><b>Your live site plus support</b> — launch guidance and help whenever you need it after go-live.</span></p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="sec-cta reveal">
+            <p>Ready to start?</p>
+            <a class="btn btn-lime" href="https://www.instagram.com/nexusdigitalhurb/" target="_blank" rel="noopener">Get Your Free Quote <span class="arr">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SERVICES ================= -->
+      <section class="section" id="services">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="eyebrow">What I Offer</p>
+            <h2>Services Built Around Your Business</h2>
+            <p>Whatever stage your business is at, there is a website solution for it, and video content to help people find it.</p>
+          </div>
+          <div class="svc-grid">
+            <div class="svc reveal">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span>
+              <h3>Startup Websites</h3>
+              <p>Launch ready websites that help early stage businesses build credibility, attract investors and convert first time visitors into customers.</p>
+            </div>
+            <div class="svc reveal">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+              <h3>Professional Service Websites</h3>
+              <p>Clean, trustworthy websites for consultants, agencies, coaches and firms, designed to generate inquiries and bookings.</p>
+            </div>
+            <div class="svc reveal">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/></svg></span>
+              <h3>Small Business Websites</h3>
+              <p>Affordable, easy to manage websites that help local and growing businesses stand out online and get found on Google.</p>
+            </div>
+            <div class="svc reveal">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.5"/><path d="M22 10v6"/></svg></span>
+              <h3>E-Learning Websites (LMS)</h3>
+              <p>Fully functional online course platforms built on WordPress with LMS plugins, including course uploads, student dashboards, quizzes and payments.</p>
+            </div>
+            <div class="svc reveal">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span>
+              <h3>E-Commerce Websites</h3>
+              <p>Conversion focused online stores with smooth checkout experiences, product management and platforms built to scale with your sales.</p>
+            </div>
+            <div class="svc reveal">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></span>
+              <h3>Website Redesigns</h3>
+              <p>Already have a site that feels outdated or underperforming? I will rebuild it with modern design, better UX and improved SEO foundations.</p>
+            </div>
+            <div class="svc video reveal">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></span>
+              <h3>AI Cinematic and UGC Video</h3>
+              <p>Scroll stopping AI brand films and UGC style videos for launches, products and ads, delivered in 48 to 72 hours.</p>
+            </div>
+            <div class="svc video reveal">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>
+              <h3>Short Form Video Editing</h3>
+              <p>Reels, TikTok and Shorts editing with strong hooks, captions, colour and clean audio, so your content stays consistent every week.</p>
+            </div>
+          </div>
+          <div class="platforms reveal">
+            <span class="pl-lbl">Platforms I Work With</span>
+            <span>WordPress</span><span>Wix</span><span>Squarespace</span><span>Framer</span>
+          </div>
+          <div class="sec-cta reveal">
+            <p>Not sure which service fits your business?</p>
+            <a class="btn btn-ghost" href="https://calendly.com/nexusdigitalhub61/30min" target="_blank" rel="noopener">Book a Free Discovery Call <span class="arr">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TESTIMONIALS — Scrollz style ================= -->
+      <section class="section testimonials-scrollz" id="testimonials">
+        <div class="wrap">
+          <div class="tst-head reveal">
+            <span class="tst-pill">Testimonials</span>
+            <h2>What Clients Say</h2>
+            <p>Real buyer reviews from my Instagram Reviews highlight, alongside the AI videos clients love.</p>
+          </div>
+
+          <div class="tst-layout">
+            <div class="ticker-col" aria-label="Client reviews">
+              <div class="ticker-track track-up">
+                <div class="tst-set" style="display:flex;flex-direction:column;gap:18px">
+                  <figure class="tst-card" style="margin:0"><span class="stars" aria-label="5.0 stars">★★★★★</span><blockquote>&ldquo;Loved the final result. The extra additions took my original idea even further, and I would happily recommend the service.&rdquo;</blockquote><hr class="tst-div" /><figcaption class="tst-foot"><span class="tst-ava">M</span><span><b>Matt L.</b><span>Website Design Client · $200 tip</span></span></figcaption></figure>
+                  <figure class="tst-card" style="margin:0"><span class="stars" aria-label="5.0 stars">★★★★★</span><blockquote>&ldquo;Really happy with the website that was created. Everything I asked for was delivered, and the sections were put together in a creative way.&rdquo;</blockquote><hr class="tst-div" /><figcaption class="tst-foot"><span class="tst-ava">W</span><span><b>Website Creation Client</b><span>New Website · $50 tip</span></span></figcaption></figure>
+                  <figure class="tst-card" style="margin:0"><span class="stars" aria-label="5.0 stars">★★★★★</span><blockquote>&ldquo;Great website design with real attention to detail. Professional throughout, quick to reply and proactive with updates — the whole process felt seamless and stress-free.&rdquo;</blockquote><hr class="tst-div" /><figcaption class="tst-foot"><span class="tst-ava">A</span><span><b>Ana</b><span>Website Design Client · $40 tip</span></span></figcaption></figure>
+                  <figure class="tst-card" style="margin:0"><span class="stars" aria-label="4.7 stars">★★★★<span class="dim">★</span></span><blockquote>&ldquo;A very good experience overall. Different views meant it took a little longer than expected, but the original expectations were met, I am happy with the result, and I would like to keep working together.&rdquo;</blockquote><hr class="tst-div" /><figcaption class="tst-foot"><span class="tst-ava">R</span><span><b>Returning Client</b><span>Website Project · 4.7 rating</span></span></figcaption></figure>
+                </div>
+                <div class="tst-set dup-set" aria-hidden="true" style="display:flex;flex-direction:column;gap:18px">
+                  <figure class="tst-card" style="margin:0"><span class="stars">★★★★★</span><blockquote>&ldquo;Loved the final result. The extra additions took my original idea even further, and I would happily recommend the service.&rdquo;</blockquote><hr class="tst-div" /><figcaption class="tst-foot"><span class="tst-ava">M</span><span><b>Matt L.</b><span>Website Design Client · $200 tip</span></span></figcaption></figure>
+                  <figure class="tst-card" style="margin:0"><span class="stars">★★★★★</span><blockquote>&ldquo;Really happy with the website that was created. Everything I asked for was delivered, and the sections were put together in a creative way.&rdquo;</blockquote><hr class="tst-div" /><figcaption class="tst-foot"><span class="tst-ava">W</span><span><b>Website Creation Client</b><span>New Website · $50 tip</span></span></figcaption></figure>
+                  <figure class="tst-card" style="margin:0"><span class="stars">★★★★★</span><blockquote>&ldquo;Great website design with real attention to detail. Professional throughout, quick to reply and proactive with updates — the whole process felt seamless and stress-free.&rdquo;</blockquote><hr class="tst-div" /><figcaption class="tst-foot"><span class="tst-ava">A</span><span><b>Ana</b><span>Website Design Client · $40 tip</span></span></figcaption></figure>
+                  <figure class="tst-card" style="margin:0"><span class="stars">★★★★<span class="dim">★</span></span><blockquote>&ldquo;A very good experience overall. Different views meant it took a little longer than expected, but the original expectations were met, I am happy with the result, and I would like to keep working together.&rdquo;</blockquote><hr class="tst-div" /><figcaption class="tst-foot"><span class="tst-ava">R</span><span><b>Returning Client</b><span>Website Project · 4.7 rating</span></span></figcaption></figure>
+                </div>
+              </div>
+            </div>
+
+            <div class="phone-wrap">
+              <div class="phone" id="reviewPhone">
+                <video class="active" src="assets/vape-store-ai-cinematic.mp4" poster="assets/vape-store-poster.jpg" autoplay muted playsinline preload="metadata" aria-label="WAKA Vape Store AI video"></video>
+                <video src="assets/car-detailing-ai-visual.mp4" poster="assets/car-detailing-ai-visual-poster.jpg" muted playsinline preload="metadata" aria-label="Car Detailing ceramic coating AI video"></video>
+                <video src="assets/glowaura-beauty-salon-ai-cinematic.mp4" poster="assets/glowaura-poster.jpg" muted playsinline preload="metadata" aria-label="GlowAura Beauty Salon AI video"></video>
+                <div class="phone-progress" aria-hidden="true"><span class="pseg"><i></i></span><span class="pseg"><i></i></span><span class="pseg"><i></i></span></div>
+                <div class="phone-top-btns">
+                  <button type="button" id="phonePauseBtn" aria-label="Pause or play video">❚❚</button>
+                  <button type="button" id="phoneMuteBtn" aria-label="Unmute or mute video">🔇</button>
+                </div>
+                <button type="button" class="phone-nav prev" id="phonePrev" aria-label="Previous video">‹</button>
+                <button type="button" class="phone-nav next" id="phoneNext" aria-label="Next video">›</button>
+                <div class="phone-hearts" aria-hidden="true"><span>♥</span><span>♥</span><span>♥</span></div>
+                <div class="phone-cap"><b id="phoneCapTitle">WAKA Vape Store</b><span id="phoneCapSub">AI Cinematic · @nexusdigitalhurb</span></div>
+              </div>
+            </div>
+
+            <div class="ticker-col" aria-label="More client reviews">
+              <div class="ticker-track track-down">
+                <div class="tst-set" style="display:flex;flex-direction:column;gap:18px">
+                  <figure class="tst-card" style="margin:0"><span class="stars" aria-label="5 stars">★★★★★</span><blockquote>&ldquo;A great, easy experience from start to finish, and very responsive throughout. Strong marks for communication and service as described — I would recommend.&rdquo;</blockquote><hr class="tst-div" /><figcaption class="tst-foot"><span class="tst-ava">R</span><span><b>Responsive Service Client</b><span>Website Client · Communication · Would recommend</span></span></figcaption></figure>
+                  <figure class="tst-card" style="margin:0"><span class="stars" aria-label="5 stars">★★★★★</span><blockquote>&ldquo;A great experience all round. My whole website was redone from scratch, and the seller was very professional and extremely patient.&rdquo;</blockquote><hr class="tst-div" /><figcaption class="tst-foot"><span class="tst-ava">W</span><span><b>Website Redesign Client</b><span>Full Redesign · Communication · Would recommend</span></span></figcaption></figure>
+                  <figure class="tst-card" style="margin:0"><span class="stars" aria-label="5.0 stars">★★★★★</span><blockquote>&ldquo;Great job — five stars.&rdquo;</blockquote><hr class="tst-div" /><figcaption class="tst-foot"><span class="tst-ava">S</span><span><b>Schecht</b><span>Website Client</span></span></figcaption></figure>
+                </div>
+                <div class="tst-set dup-set" aria-hidden="true" style="display:flex;flex-direction:column;gap:18px">
+                  <figure class="tst-card" style="margin:0"><span class="stars">★★★★★</span><blockquote>&ldquo;A great, easy experience from start to finish, and very responsive throughout. Strong marks for communication and service as described — I would recommend.&rdquo;</blockquote><hr class="tst-div" /><figcaption class="tst-foot"><span class="tst-ava">R</span><span><b>Responsive Service Client</b><span>Website Client · Communication · Would recommend</span></span></figcaption></figure>
+                  <figure class="tst-card" style="margin:0"><span class="stars">★★★★★</span><blockquote>&ldquo;A great experience all round. My whole website was redone from scratch, and the seller was very professional and extremely patient.&rdquo;</blockquote><hr class="tst-div" /><figcaption class="tst-foot"><span class="tst-ava">W</span><span><b>Website Redesign Client</b><span>Full Redesign · Communication · Would recommend</span></span></figcaption></figure>
+                  <figure class="tst-card" style="margin:0"><span class="stars">★★★★★</span><blockquote>&ldquo;Great job — five stars.&rdquo;</blockquote><hr class="tst-div" /><figcaption class="tst-foot"><span class="tst-ava">S</span><span><b>Schecht</b><span>Website Client</span></span></figcaption></figure>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tst-cta reveal">
+            <p>Ready to become the next success story?</p>
+            <a class="btn btn-lime" href="https://www.instagram.com/nexusdigitalhurb/" target="_blank" rel="noopener">Start Your Project <span class="arr">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FAQ ================= -->
+      <section class="section" id="faq">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="eyebrow">Common Questions</p>
+            <h2>Frequently Asked Questions</h2>
+          </div>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">Which platform is right for my website: WordPress, Wix, Squarespace or Framer?<span class="chev">+</span></button>
+              <div class="faq-a"><p>It depends on your goals, budget and how much control you want over the backend. During our discovery call, I will recommend the best platform for your specific needs, whether that is WordPress for flexibility and scale, Wix or Squarespace for simplicity, or Framer for modern, design forward sites.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">How long does it take to design and build a website?<span class="chev">+</span></button>
+              <div class="faq-a"><p>Most websites take between 2 and 4 weeks from kickoff to launch, depending on the complexity of the project, for example a simple small business site compared with a full e-commerce store or LMS platform.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">Do you offer e-commerce website design?<span class="chev">+</span></button>
+              <div class="faq-a"><p>Yes. I design and build online stores with secure checkout, product management and a shopping experience built to convert visitors into paying customers.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">Can you build an online course or membership website?<span class="chev">+</span></button>
+              <div class="faq-a"><p>Absolutely. I build e-learning websites on WordPress using LMS plugins, complete with course uploads, student dashboards, quizzes and payment integration.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">Will my website be mobile friendly and SEO optimized?<span class="chev">+</span></button>
+              <div class="faq-a"><p>Yes. Every website I build is fully responsive and set up with on page SEO best practices from day one, so you are set up to rank and load fast on any device.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">Do you provide support after the website launches?<span class="chev">+</span></button>
+              <div class="faq-a"><p>Yes, I offer post launch support and maintenance packages so you always have help when you need updates, changes or troubleshooting.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">How much does a website cost?<span class="chev">+</span></button>
+              <div class="faq-a"><p>Pricing depends on the scope of your project: number of pages, features like LMS or e-commerce, and platform. Book a free consultation and I will give you a clear quote with no obligation.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">Can you also create videos for my business?<span class="chev">+</span></button>
+              <div class="faq-a"><p>Yes. Alongside websites, I create AI cinematic videos, AI UGC videos and edited short form content for Reels, TikTok and Shorts. Most videos are delivered within 48 to 72 hours, including script, captions, colour and audio polish.</p></div>
+            </div>
+          </div>
+          <div class="sec-cta reveal">
+            <p>Still have questions?</p>
+            <a class="btn btn-light" href="#contact">Send Me a Message <span class="arr">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <section class="section alt" id="contact">
+        <div class="wrap">
+          <div class="contact-grid">
+            <div class="contact-info reveal">
+              <p class="eyebrow">Let&rsquo;s Work Together</p>
+              <h2>Let&rsquo;s Build Your Next Website, and the Videos That Promote It</h2>
+              <p>Tell me about your project and I will reply with next steps and a clear, no obligation quote. Prefer to talk first? Book a free consultation and we will map out the right website and video plan for your business.</p>
+              <div class="contact-rows">
+                <a class="contact-row" href="mailto:nexusdigitalhub61@gmail.com">
+                  <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+                  <span><small>Email</small><b>nexusdigitalhub61@gmail.com</b></span>
+                </a>
+                <a class="contact-row" href="https://www.instagram.com/nexusdigitalhurb" target="_blank" rel="noopener">
+                  <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></span>
+                  <span><small>Instagram</small><b>@nexusdigitalhurb</b></span>
+                </a>
+              </div>
+            </div>
+            <form id="contactForm" class="reveal" novalidate>
+              <div class="field">
+                <label for="fName">Your name</label>
+                <input id="fName" name="name" type="text" placeholder="e.g. Sarah Johnson" autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="fEmail">Your email</label>
+                <input id="fEmail" name="email" type="email" placeholder="you@yourbusiness.com" autocomplete="email" />
+              </div>
+              <div class="field">
+                <label for="fType">What do you need?</label>
+                <select id="fType" name="type">
+                  <option>New website</option>
+                  <option>Website redesign</option>
+                  <option>E-commerce store</option>
+                  <option>E-learning / LMS website</option>
+                  <option>AI cinematic video</option>
+                  <option>AI UGC video</option>
+                  <option>Short form video editing</option>
+                  <option>Website plus video package</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fMsg">Tell me about your project</label>
+                <textarea id="fMsg" name="message" placeholder="Your business, your goals, and your timeline..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-lime">Send Message <span class="arr">→</span></button>
+              <p class="form-error" id="formError" role="alert" aria-live="polite"></p>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+              <p class="form-note">This opens your email app with the message addressed to Nexus Digital Service.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="#top" style="text-decoration:none">
+              <img class="logo-foot" src="assets/logo.png" alt="Nexus Digital" width="1610" height="356" />
+            </a>
+            <p class="tag">Nexus Digital Service. Websites designed to perform, and AI videos that get your business seen.</p>
+          </div>
+          <div class="foot-links">
+            <div>
+              <h4>Explore</h4>
+              <a href="#projects">Projects</a>
+              <a href="#video">AI Video</a>
+              <a href="#about">About</a>
+              <a href="#services">Services</a>
+              <a href="#faq">FAQ</a>
+            </div>
+            <div>
+              <h4>Connect</h4>
+              <a href="mailto:nexusdigitalhub61@gmail.com">Email</a>
+              <a href="https://www.instagram.com/nexusdigitalhurb" target="_blank" rel="noopener">Instagram</a>
+              <a href="#contact">Upwork</a>
+              <a href="#contact">Fiverr</a>
+              <a href="#contact">Contra</a>
+            </div>
+          </div>
+        </div>
+        <div class="foot-bottom">
+          <span>© 2026 Nexus Digital Service. All rights reserved.</span>
+          <span>WordPress · Wix · Squarespace · Framer · AI Video</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile menu
+      var burger = document.getElementById('burger');
+      var mobileMenu = document.getElementById('mobileMenu');
+      burger.addEventListener('click', function () {
+        var open = mobileMenu.classList.toggle('open');
+        burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      mobileMenu.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', function () {
+          mobileMenu.classList.remove('open');
+          burger.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Project filter
+      var filterBtns = document.querySelectorAll('.filter-btn');
+      var cards = document.querySelectorAll('#projectGrid .card');
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          filterBtns.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          var f = btn.getAttribute('data-filter');
+          cards.forEach(function (card) {
+            var cats = (card.getAttribute('data-cat') || '').split(' ');
+            var show = f === 'all' || cats.indexOf(f) !== -1;
+            card.classList.toggle('hidden', !show);
+          });
+        });
+      });
+
+      // FAQ accordion
+      document.querySelectorAll('.faq-item').forEach(function (item) {
+        var q = item.querySelector('.faq-q');
+        q.addEventListener('click', function () {
+          var isOpen = item.classList.contains('open');
+          document.querySelectorAll('.faq-item.open').forEach(function (o) {
+            o.classList.remove('open');
+            o.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+          });
+          if (!isOpen) {
+            item.classList.add('open');
+            q.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      // Contact form -> mailto (static site: opens visitor's email app addressed to Emmanuel)
+      document.getElementById('contactForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('fName').value.trim();
+        var email = document.getElementById('fEmail').value.trim();
+        var type = document.getElementById('fType').value.trim();
+        var msg = document.getElementById('fMsg').value.trim();
+        var errorEl = document.getElementById('formError');
+        var statusEl = document.getElementById('formStatus');
+        function showError(text) {
+          if (statusEl) { statusEl.textContent = ''; statusEl.classList.remove('show'); }
+          if (errorEl) { errorEl.textContent = text; errorEl.classList.add('show'); }
+        }
+        if (!name || !email || !msg) {
+          showError('Please fill in your name, email and a message about your project before sending.');
+          return;
+        }
+        if (errorEl) { errorEl.textContent = ''; errorEl.classList.remove('show'); }
+        var subject = 'New enquiry from ' + name;
+        var lines = [];
+        lines.push('Name: ' + name);
+        lines.push('Email: ' + email);
+        if (type) lines.push('What do you need?: ' + type);
+        lines.push('Message: ' + msg);
+        var body = lines.join('\n');
+        window.location.href = 'mailto:nexusdigitalhub61@gmail.com?subject=' +
+          encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        if (statusEl) { statusEl.textContent = 'Opening your email app to send this to Emmanuel'; statusEl.classList.add('show'); }
+      });
+
+      // AI videos — tap to unmute
+      document.querySelectorAll('[data-unmute]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var wrap = btn.closest('.video-wrap');
+          var vid = wrap ? wrap.querySelector('video') : null;
+          if (!vid) return;
+          vid.muted = false;
+          vid.volume = 1;
+          if (vid.paused) { var p = vid.play(); if (p) p.catch(function () {}); }
+          btn.style.display = 'none';
+        });
+      });
+      document.querySelectorAll('.reel-real video, .hero-video').forEach(function (vid) {
+        vid.addEventListener('volumechange', function () {
+          var wrap = vid.closest('.video-wrap');
+          var btn = wrap ? wrap.querySelector('[data-unmute]') : null;
+          if (btn && !vid.muted && vid.volume > 0) btn.style.display = 'none';
+          if (btn && vid.muted) btn.style.display = '';
+        });
+      });
+      // Pause AI videos when they scroll off screen, resume when back in view
+      if ('IntersectionObserver' in window) {
+        var videoIO = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            var v = en.target;
+            if (en.isIntersecting) {
+              var pr = v.play(); if (pr) pr.catch(function () {});
+            } else if (!v.paused) {
+              v.pause();
+            }
+          });
+        }, { threshold: 0.25 });
+        document.querySelectorAll('.reel-real video, .hero-video').forEach(function (v) { videoIO.observe(v); });
+      }
+
+      // Process timeline — scroll reveal, active dots and progress fill
+      (function () {
+        var timeline = document.getElementById('procTimeline');
+        var fill = document.getElementById('procFill');
+        if (!timeline) return;
+        var steps = timeline.querySelectorAll('.proc-step');
+        var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!reduceMotion && 'IntersectionObserver' in window) {
+          timeline.classList.add('armed');
+          var stepIO = new IntersectionObserver(function (entries) {
+            entries.forEach(function (en) {
+              if (en.isIntersecting) {
+                en.target.classList.add('in');
+                en.target.classList.add('active');
+              }
+            });
+          }, { threshold: 0.22, rootMargin: '0px 0px -8% 0px' });
+          steps.forEach(function (s) { stepIO.observe(s); });
+        } else {
+          steps.forEach(function (s) { s.classList.add('in'); s.classList.add('active'); });
+          if (fill) fill.style.height = '100%';
+          return;
+        }
+        var ticking = false;
+        function updateProgress() {
+          ticking = false;
+          if (!fill) return;
+          var rect = timeline.getBoundingClientRect();
+          var vh = window.innerHeight || 800;
+          var trigger = vh * 0.62;
+          var pct = ((trigger - rect.top) / rect.height) * 100;
+          if (pct < 0) pct = 0;
+          if (pct > 100) pct = 100;
+          fill.style.height = pct + '%';
+          // keep only the furthest reached dot lit as the current step
+          var current = -1;
+          steps.forEach(function (s, i) {
+            var r = s.getBoundingClientRect();
+            if (r.top < trigger) current = i;
+          });
+          steps.forEach(function (s, i) { s.classList.toggle('active', i <= current); });
+        }
+        function onScroll() {
+          if (!ticking) { ticking = true; window.requestAnimationFrame(updateProgress); }
+        }
+        window.addEventListener('scroll', onScroll, { passive: true });
+        window.addEventListener('resize', onScroll);
+        updateProgress();
+      })();
+
+      // Review phone — story-style player cycling 3 clips
+      (function () {
+        var phone = document.getElementById('reviewPhone');
+        if (!phone) return;
+        var vids = Array.prototype.slice.call(phone.querySelectorAll('video'));
+        var fills = phone.querySelectorAll('.pseg i');
+        var titles = [['WAKA Vape Store','AI Cinematic · @nexusdigitalhurb'],['Car Detailing','Ceramic Coating · @nexusdigitalhurb'],['GlowAura Beauty Salon','AI Cinematic · @nexusdigitalhurb']];
+        var capT = document.getElementById('phoneCapTitle');
+        var capS = document.getElementById('phoneCapSub');
+        var idx = 0, userPaused = false, isMuted = true;
+        function render() {
+          vids.forEach(function (v, i) {
+            v.classList.toggle('active', i === idx);
+            if (i !== idx) { v.pause(); try { v.currentTime = 0; } catch (e) {} }
+          });
+          fills.forEach(function (f, i) { f.style.width = i < idx ? '100%' : '0%'; });
+          if (capT) capT.textContent = titles[idx][0];
+          if (capS) capS.textContent = titles[idx][1];
+          var cur = vids[idx];
+          cur.muted = isMuted;
+          if (!userPaused) { var p = cur.play(); if (p) p.catch(function () {}); }
+          var pb = document.getElementById('phonePauseBtn');
+          if (pb) pb.textContent = userPaused ? '▶' : '❚❚';
+          var mb = document.getElementById('phoneMuteBtn');
+          if (mb) mb.textContent = isMuted ? '🔇' : '🔊';
+        }
+        function go(n) { idx = (n + vids.length) % vids.length; userPaused = false; render(); }
+        vids.forEach(function (v) {
+          v.addEventListener('ended', function () { go(idx + 1); });
+          v.addEventListener('timeupdate', function () {
+            if (v !== vids[idx] || !v.duration) return;
+            fills[idx].style.width = ((v.currentTime / v.duration) * 100) + '%';
+          });
+        });
+        var nextB = document.getElementById('phoneNext');
+        var prevB = document.getElementById('phonePrev');
+        if (nextB) nextB.addEventListener('click', function () { go(idx + 1); });
+        if (prevB) prevB.addEventListener('click', function () { go(idx - 1); });
+        var pauseB = document.getElementById('phonePauseBtn');
+        if (pauseB) pauseB.addEventListener('click', function () {
+          var cur = vids[idx];
+          if (cur.paused) { userPaused = false; var p = cur.play(); if (p) p.catch(function () {}); }
+          else { userPaused = true; cur.pause(); }
+          pauseB.textContent = userPaused ? '▶' : '❚❚';
+        });
+        var muteB = document.getElementById('phoneMuteBtn');
+        if (muteB) muteB.addEventListener('click', function () {
+          isMuted = !isMuted;
+          vids[idx].muted = isMuted;
+          muteB.textContent = isMuted ? '🔇' : '🔊';
+        });
+        if ('IntersectionObserver' in window) {
+          new IntersectionObserver(function (entries) {
+            entries.forEach(function (en) {
+              var cur = vids[idx];
+              if (en.isIntersecting) { if (!userPaused) { var p = cur.play(); if (p) p.catch(function () {}); } }
+              else if (!cur.paused) { cur.pause(); }
+            });
+          }, { threshold: 0.2 }).observe(phone);
+        }
+        render();
+      })();
+
+      // Hero smoke — monochrome WebGL fluid/smoke shader (Portfolite-style, no cursor interaction)
+      (function () {
+        var hero = document.getElementById('heroSection');
+        var canvas = document.getElementById('heroSmokeCanvas');
+        if (!hero || !canvas) return;
+        var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var startTime = performance.now();
+        var running = true;
+        var rafId = null;
+
+        function drawFallback() {
+          var ctx2 = canvas.getContext('2d');
+          if (!ctx2) return;
+          var w = canvas.width, h = canvas.height;
+          ctx2.fillStyle = '#000'; ctx2.fillRect(0, 0, w, h);
+          ctx2.globalCompositeOperation = 'screen';
+          var blobs = [[0.22,0.42,0.42,'232,232,232',0.5],[0.5,0.36,0.5,'154,154,154',0.42],[0.76,0.46,0.44,'255,255,255',0.36],[0.38,0.55,0.36,'68,68,68',0.5],[0.64,0.30,0.3,'200,200,200',0.32]];
+          blobs.forEach(function (b) {
+            var g = ctx2.createRadialGradient(w*b[0], h*b[1], 0, w*b[0], h*b[1], w*b[2]*0.5);
+            g.addColorStop(0, 'rgba(' + b[3] + ',' + b[4] + ')');
+            g.addColorStop(1, 'rgba(0,0,0,0)');
+            ctx2.fillStyle = g; ctx2.fillRect(0, 0, w, h);
+          });
+          canvas.style.opacity = '0.82';
+        }
+
+        var gl = null;
+        try { gl = canvas.getContext('webgl', { alpha: false, antialias: false, powerPreference: 'low-power' }) || canvas.getContext('experimental-webgl'); } catch (e) { gl = null; }
+        if (!gl) { 
+          // size fallback canvas
+          var fw = hero.clientWidth || window.innerWidth, fh = hero.clientHeight || 700;
+          canvas.width = Math.min(fw, 1600); canvas.height = fh;
+          drawFallback(); return;
+        }
+
+        var vsSrc = 'attribute vec2 p; void main(){ gl_Position = vec4(p,0.0,1.0); }';
+        var fsSrc = [
+          'precision highp float;',
+          'uniform vec2 u_res; uniform float u_time;',
+          'float hash(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7)))*43758.5453123); }',
+          'float noise(vec2 p){ vec2 i=floor(p); vec2 f=fract(p); vec2 u=f*f*(3.0-2.0*f); return mix(mix(hash(i),hash(i+vec2(1.0,0.0)),u.x), mix(hash(i+vec2(0.0,1.0)),hash(i+vec2(1.0,1.0)),u.x), u.y); }',
+          'float fbm(vec2 p){ float v=0.0; float a=0.5; mat2 r=mat2(0.8,0.6,-0.6,0.8); for(int i=0;i<5;i++){ v+=a*noise(p); p=r*p*2.02; a*=0.5; } return v; }',
+          'void main(){',
+          ' vec2 uv = gl_FragCoord.xy / u_res.xy;',
+          ' float t = u_time;',
+          ' float sway = 0.22*sin(t*0.07) + 0.10*sin(uv.x*3.0 + t*0.05);',
+          ' float centerY = 0.54 + 0.15*sin(uv.x*4.2 - 0.6 + sway) - 0.10*(uv.x-0.5);',
+          ' float dist = abs(uv.y - centerY);',
+          ' vec2 q = vec2( fbm(vec2(uv.x*2.4 - t*0.055, uv.y*3.0 + t*0.018)), fbm(vec2(uv.x*2.4+5.2 - t*0.045, uv.y*3.0+1.3)) );',
+          ' vec2 rr = vec2( fbm(vec2(uv.x*3.4 + 2.2*q.x - t*0.085, uv.y*4.6 + 2.2*q.y + t*0.012)), fbm(vec2(uv.x*3.4+8.3 + 2.0*q.x, uv.y*4.6+2.8*q.y - t*0.06)) );',
+          ' float smoke = fbm(vec2(uv.x*3.0 - t*0.075 + 2.6*rr.x, uv.y*5.2 + 2.6*rr.y));',
+          ' float smoke2 = fbm(vec2(uv.x*5.5 - t*0.11 + 3.0*rr.x, uv.y*8.0 + 3.0*q.y));',
+          ' float width = 0.32 + 0.11*q.x + 0.06*sin(t*0.09 + uv.x*2.0);',
+          ' float ribbon = smoothstep(width, 0.015, dist); ribbon = pow(ribbon, 1.35);',
+          ' float density = ribbon * smoothstep(0.22, 0.88, smoke + ribbon*0.38 + smoke2*0.18);',
+          ' float edgeX = smoothstep(0.0,0.045,uv.x)*smoothstep(1.0,0.955,uv.x);',
+          ' float edgeY = smoothstep(0.0,0.03,uv.y)*smoothstep(1.0,0.97,uv.y);',
+          ' float inten = density * (0.22 + edgeX*0.78) * edgeY;',
+          ' float core = smoothstep(0.48, 0.96, smoke + (1.0 - min(dist*2.4,1.0))*0.28 + smoke2*0.12);',
+          ' vec3 col = mix(vec3(0.20,0.20,0.20), vec3(0.604,0.604,0.604), clamp(smoke*1.15,0.0,1.0));',
+          ' col = mix(col, vec3(0.91,0.91,0.91), core*ribbon*0.75);',
+          ' col = mix(col, vec3(1.0,1.0,1.0), core*core*ribbon*0.35);',
+          ' gl_FragColor = vec4(col * inten * 0.92, 1.0);',
+          '}'
+        ].join('\n');
+
+        function makeShader(type, src) { var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; }
+        var prog = gl.createProgram();
+        gl.attachShader(prog, makeShader(gl.VERTEX_SHADER, vsSrc));
+        gl.attachShader(prog, makeShader(gl.FRAGMENT_SHADER, fsSrc));
+        gl.linkProgram(prog);
+        if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) { drawFallback(); return; }
+        gl.useProgram(prog);
+        var buf = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+        var loc = gl.getAttribLocation(prog, 'p');
+        gl.enableVertexAttribArray(loc);
+        gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+        var uRes = gl.getUniformLocation(prog, 'u_res');
+        var uTime = gl.getUniformLocation(prog, 'u_time');
+
+        function resize() {
+          var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+          var w = Math.max(320, Math.floor(hero.clientWidth * dpr * 0.85));
+          var h = Math.max(320, Math.floor(hero.clientHeight * dpr * 0.85));
+          if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; gl.viewport(0, 0, w, h); }
+        }
+        resize();
+        window.addEventListener('resize', resize);
+
+        function render(now) {
+          var elapsed = (now - startTime) / 1000;
+          var fade = Math.min(elapsed / 3.2, 1);
+          var eased = fade * fade * (3 - 2 * fade);
+          canvas.style.opacity = (0.85 * eased).toFixed(3);
+          resize();
+          gl.uniform2f(uRes, canvas.width, canvas.height);
+          gl.uniform1f(uTime, reduceMotion ? 14.0 : elapsed);
+          gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+          if (reduceMotion) { canvas.style.opacity = '0.82'; return; }
+          if (running) rafId = window.requestAnimationFrame(render);
+        }
+        if (reduceMotion) { resize(); gl.uniform2f(uRes, canvas.width, canvas.height); gl.uniform1f(uTime, 14.0); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); canvas.style.opacity = '0.82'; }
+        else {
+          rafId = window.requestAnimationFrame(render);
+          if ('IntersectionObserver' in window) {
+            new IntersectionObserver(function (entries) {
+              entries.forEach(function (en) {
+                if (en.isIntersecting) { if (!running) { running = true; startTime = performance.now() - 3400; rafId = window.requestAnimationFrame(render); } }
+                else { running = false; if (rafId) window.cancelAnimationFrame(rafId); }
+              });
+            }, { threshold: 0 }).observe(hero);
+          }
+        }
+      })();
+
+      // Custom cursor dot — site-wide, beside/below the normal arrow, does not affect smoke
+      (function () {
+        var dot = document.getElementById('cursorDot');
+        if (!dot || (window.matchMedia && window.matchMedia('(hover: none)').matches)) return;
+        var tx = -100, ty = -100, cx = -100, cy = -100, shown = false;
+        document.addEventListener('mousemove', function (e) {
+          tx = e.clientX + 11; ty = e.clientY + 14;
+          if (!shown) { shown = true; cx = tx; cy = ty; dot.style.opacity = '1'; }
+        }, { passive: true });
+        document.addEventListener('mouseleave', function () { dot.style.opacity = '0'; shown = false; });
+        (function loop() {
+          cx += (tx - cx) * 0.38; cy += (ty - cy) * 0.38;
+          dot.style.transform = 'translate(' + (cx - 7) + 'px,' + (cy - 7) + 'px)';
+          window.requestAnimationFrame(loop);
+        })();
+      })();
+
+      // Hero heading — blur-to-sharp as it comes fully into view
+      (function () {
+        var h1 = document.querySelector('.hero h1');
+        if (!h1) return;
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        var ticking = false;
+        function update() {
+          ticking = false;
+          var rect = h1.getBoundingClientRect();
+          var vh = window.innerHeight || 800;
+          var visible = Math.max(0, Math.min(rect.bottom, vh) - Math.max(rect.top, 0));
+          var ratio = rect.height ? visible / rect.height : 0;
+          if (ratio >= 0.995) { h1.style.filter = 'none'; h1.style.transform = 'none'; return; }
+          if (ratio <= 0) { h1.style.filter = 'blur(13px)'; return; }
+          var blur = (1 - ratio) * 14;
+          h1.style.filter = 'blur(' + blur.toFixed(1) + 'px)';
+          h1.style.transform = 'scaleY(' + (1 + (1 - ratio) * 0.055).toFixed(3) + ')';
+        }
+        function onScroll() { if (!ticking) { ticking = true; window.requestAnimationFrame(update); } }
+        window.addEventListener('scroll', onScroll, { passive: true });
+        window.addEventListener('resize', onScroll);
+        update();
+      })();
+
+      // Reveal on scroll
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+          });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+      } else {
+        document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+      }
+    </script>
+  </body>
+</html>
